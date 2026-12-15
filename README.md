@@ -1,6 +1,6 @@
 # Planning benchmark solutions, December 2026
 
-Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp repository.
+Solutions below the best published or listed values for public planning benchmarks: home health care routing, hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp repository.
 
 ## Home health care routing and scheduling (Mankowska et al. 2014)
 
@@ -51,14 +51,6 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 
 We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
 
-## Unified home health care routing (UHHC): Bazirha et al. (2023a) instance K2
-
-| Instance | Best published (Ceschia et al. 2027, Table 9) | This solution |
-|---|---|---|
-| K2 | 64.5 | 62.5 |
-
-The solution, `uhhc/K2.sol.json`, is for the K2 instance as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts it and reports a total of 125; its output is in `uhhc/K2_validator_output.txt`. As Appendix A of Ceschia, Di Gaspero, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so it is divided by 2 for comparison with Table 9: 125 / 2 = 62.5. Table 9's best value for K2 is 64.5; the same table gives a lower bound of 57.5.
-
 ## Hospital timetabling: IHTP (IHTC-2024)
 
 | Instance | Listed best on 15 Dec 2026 | This solution |
@@ -76,6 +68,10 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 | R3L4 | 31,553,558 | 31,552,348 |
 
 `pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4). PESPlib's verification program (verification.cpp) reports each feasible with the objective shown; its output is in `pesplib/`. Both were sent to TimPassLib, https://timpasslib.aalto.fi/pesplib.html, on 15 Dec 2026.
+
+## Withdrawn
+
+Version 1.2 included a solution for UHHC instance K2. It has been withdrawn: it places some of a patient's services in different time windows, which the problem's definition does not allow, although the repository's validator accepted it.
 
 ## Licence
 
