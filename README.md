@@ -4,50 +4,50 @@ Solutions below the best published or listed values for three public planning be
 
 ## Home health care routing and scheduling (Mankowska et al. 2014)
 
-38 instances. Cost = (distance + total tardiness + maximum tardiness) / 3, as in the hhcrsp repository (https://github.com/iolab-uniud/hhcrsp). "Best published" is the lowest best value reported in Tables 6 and 7 of Ceschia, Di Gaspero, Rosati and Schaerf, International Transactions in Operational Research 33 (2026) 38-67, https://doi.org/10.1111/itor.13585. Those tables include the authors' own results and those of Mankowska et al. (2014), Lasfargeas et al. (2019) and Kummer et al. (2020, 2024). Instance groups B-G hold 25, 50, 75, 100, 200 and 300 patients.
+38 instances. Cost = (distance + total tardiness + maximum tardiness) / 3, as in the hhcrsp repository (https://github.com/iolab-uniud/hhcrsp). "Best published" is the lower of two values: the lowest best value in Tables 6 and 7 of Ceschia, Di Gaspero, Rosati and Schaerf, International Transactions in Operational Research 33 (2026) 38-67, https://doi.org/10.1111/itor.13585, which include the authors' own results and those of Mankowska et al. (2014), Lasfargeas et al. (2019) and Kummer et al. (2020, 2024); and the best-solutions table in the hhcrsp repository (solutions/mankowska_best.md). The "Source" column says which. Instance groups B-G hold 25, 50, 75, 100, 200 and 300 patients.
 
 Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc_mankowska/validator_output/` holds the output of the hhcrsp repository's `validator.py` for each one: the validator accepts each solution and reports the total cost shown.
 
-| Instance | File | Best published | This solution |
-|---|---|---|---|
-| B6 | InstanzCPLEX_HCSRP_25_6 | 447.8 | 440.929 |
-| D3 | InstanzCPLEX_HCSRP_75_3 | 613.12 | 612.869 |
-| D4 | InstanzCPLEX_HCSRP_75_4 | 770.60 | 767.714 |
-| D5 | InstanzCPLEX_HCSRP_75_5 | 651.65 | 649.714 |
-| D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | 686.722 |
-| D7 | InstanzCPLEX_HCSRP_75_7 | 565.78 | 563.716 |
-| D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | 647.733 |
-| D9 | InstanzCPLEX_HCSRP_75_9 | 651.10 | 649.828 |
-| D10 | InstanzCPLEX_HCSRP_75_10 | 1155.89 | 1148.653 |
-| E1 | InstanzVNS_HCSRP_100_1 | 1257.71 | 1255.196 |
-| E2 | InstanzVNS_HCSRP_100_2 | 780.57 | 777.748 |
-| E3 | InstanzVNS_HCSRP_100_3 | 758.24 | 753.206 |
-| E4 | InstanzVNS_HCSRP_100_4 | 679.57 | 670.839 |
-| E5 | InstanzVNS_HCSRP_100_5 | 714.00 | 702.943 |
-| E6 | InstanzVNS_HCSRP_100_6 | 751.26 | 740.958 |
-| E7 | InstanzVNS_HCSRP_100_7 | 680.55 | 677.385 |
-| E8 | InstanzVNS_HCSRP_100_8 | 708.08 | 706.174 |
-| E9 | InstanzVNS_HCSRP_100_9 | 840.14 | 838.623 |
-| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | 1224.479 |
-| F2 | InstanzVNS_HCSRP_200_2 | 1214.39 | 1195.234 |
-| F3 | InstanzVNS_HCSRP_200_3 | 1136.95 | 1123.270 |
-| F4 | InstanzVNS_HCSRP_200_4 | 1027.68 | 1026.561 |
-| F5 | InstanzVNS_HCSRP_200_5 | 1214.61 | 1190.778 |
-| F6 | InstanzVNS_HCSRP_200_6 | 1231.47 | 1216.531 |
-| F7 | InstanzVNS_HCSRP_200_7 | 1063.33 | 1041.420 |
-| F8 | InstanzVNS_HCSRP_200_8 | 1077.12 | 1056.390 |
-| F9 | InstanzVNS_HCSRP_200_9 | 1183.69 | 1177.866 |
-| F10 | InstanzVNS_HCSRP_200_10 | 1274.71 | 1256.937 |
-| G1 | InstanzVNS_HCSRP_300_1 | 1668.14 | 1641.246 |
-| G2 | InstanzVNS_HCSRP_300_2 | 1633.70 | 1566.994 |
-| G3 | InstanzVNS_HCSRP_300_3 | 1387.44 | 1377.235 |
-| G4 | InstanzVNS_HCSRP_300_4 | 1448.65 | 1414.057 |
-| G5 | InstanzVNS_HCSRP_300_5 | 1547.88 | 1521.714 |
-| G6 | InstanzVNS_HCSRP_300_6 | 1630.98 | 1599.960 |
-| G7 | InstanzVNS_HCSRP_300_7 | 1494.00 | 1466.542 |
-| G8 | InstanzVNS_HCSRP_300_8 | 1444.88 | 1413.209 |
-| G9 | InstanzVNS_HCSRP_300_9 | 1762.51 | 1736.828 |
-| G10 | InstanzVNS_HCSRP_300_10 | 1664.70 | 1630.903 |
+| Instance | File | Best published | Source | This solution |
+|---|---|---|---|---|
+| B6 | InstanzCPLEX_HCSRP_25_6 | 447.8 | paper (Lasfargeas et al. 2019) | 440.929 |
+| D3 | InstanzCPLEX_HCSRP_75_3 | 613.12 | paper | 612.869 |
+| D4 | InstanzCPLEX_HCSRP_75_4 | 770.60 | paper | 767.714 |
+| D5 | InstanzCPLEX_HCSRP_75_5 | 651.65 | paper | 649.714 |
+| D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.722 |
+| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.716 |
+| D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 647.733 |
+| D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.828 |
+| D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.653 |
+| E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.196 |
+| E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 777.748 |
+| E3 | InstanzVNS_HCSRP_100_3 | 757.834 | repository | 753.206 |
+| E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 670.839 |
+| E5 | InstanzVNS_HCSRP_100_5 | 707.682 | repository | 702.943 |
+| E6 | InstanzVNS_HCSRP_100_6 | 748.906 | repository | 740.958 |
+| E7 | InstanzVNS_HCSRP_100_7 | 679.048 | repository | 677.385 |
+| E8 | InstanzVNS_HCSRP_100_8 | 707.114 | repository | 706.174 |
+| E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 838.623 |
+| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1224.479 |
+| F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1195.234 |
+| F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1123.270 |
+| F4 | InstanzVNS_HCSRP_200_4 | 1027.68 | paper | 1026.561 |
+| F5 | InstanzVNS_HCSRP_200_5 | 1191.46 | repository | 1190.778 |
+| F6 | InstanzVNS_HCSRP_200_6 | 1219.84 | repository | 1216.531 |
+| F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1041.420 |
+| F8 | InstanzVNS_HCSRP_200_8 | 1070.92 | repository | 1056.390 |
+| F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1177.866 |
+| F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1256.937 |
+| G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1641.246 |
+| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1566.994 |
+| G3 | InstanzVNS_HCSRP_300_3 | 1379.68 | repository | 1377.235 |
+| G4 | InstanzVNS_HCSRP_300_4 | 1418.59 | repository | 1414.057 |
+| G5 | InstanzVNS_HCSRP_300_5 | 1540.88 | repository | 1521.714 |
+| G6 | InstanzVNS_HCSRP_300_6 | 1619.5 | repository | 1599.960 |
+| G7 | InstanzVNS_HCSRP_300_7 | 1468.5 | repository | 1466.542 |
+| G8 | InstanzVNS_HCSRP_300_8 | 1420.91 | repository | 1413.209 |
+| G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1736.828 |
+| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1630.903 |
 
 We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
 
