@@ -1,6 +1,6 @@
 # Planning benchmark solutions, December 2026
 
-Solutions below the best published or listed values for three public planning benchmarks: home health care routing, hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp repository.
+Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp repository.
 
 ## Home health care routing and scheduling (Mankowska et al. 2014)
 
@@ -50,6 +50,14 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1630.903 |
 
 We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
+
+## Unified home health care routing (UHHC): Bazirha et al. (2023a) instance K2
+
+| Instance | Best published (Ceschia et al. 2027, Table 9) | This solution |
+|---|---|---|
+| K2 | 64.5 | 62.5 |
+
+The solution, `uhhc/K2.sol.json`, is for the K2 instance as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts it and reports a total of 125; its output is in `uhhc/K2_validator_output.txt`. As Appendix A of Ceschia, Di Gaspero, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so it is divided by 2 for comparison with Table 9: 125 / 2 = 62.5. Table 9's best value for K2 is 64.5; the same table gives a lower bound of 57.5.
 
 ## Hospital timetabling: IHTP (IHTC-2024)
 
