@@ -65,8 +65,9 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 | Instance | Listed best on 15 Dec 2026 | This solution |
 |---|---|---|
 | R2L2 | 38,783,647 | 38,773,694 |
+| R3L4 | 31,553,558 | 31,552,348 |
 
-`pesplib/R2L2_Timetable.csv` gives a time for each of the 4,204 events. PESPlib's verification program (verification.cpp) reports it feasible with objective 38,773,694; its output is in `pesplib/`. It was sent to TimPassLib, https://timpasslib.aalto.fi/pesplib.html, on 15 Dec 2026.
+`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4). PESPlib's verification program (verification.cpp) reports each feasible with the objective shown; its output is in `pesplib/`. Both were sent to TimPassLib, https://timpasslib.aalto.fi/pesplib.html, on 15 Dec 2026.
 
 ## Licence
 
