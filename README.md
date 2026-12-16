@@ -1,6 +1,6 @@
 # Planning benchmark solutions, December 2026
 
-Solutions below the best published or listed values for public planning benchmarks: home health care routing, hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp repository.
+Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp and UHHC repositories.
 
 ## Home health care routing and scheduling (Mankowska et al. 2014)
 
@@ -51,6 +51,21 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 
 We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
 
+## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
+
+| Instance | Best published (Ceschia et al. 2027, Table 9) | Lower bound (Table 9) | This solution |
+|---|---|---|---|
+| K1 | 77 | 38 | 75 |
+| K6 | 219 | 82.5 | 217.5 |
+| L2 | 90 | none | 86.5 |
+| L3 | 121.5 | none | 91 |
+| L6 | 429 | none | 374.5 |
+| N2001 (Table 9: N 200 p) | 138 | none | 105 |
+
+The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare; the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 182 / 2 = 91). For L2, L3, L6 and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. Each solution was improved starting from a solution in the UHHC repository (CC BY 4.0), by the authors of the 2027 paper.
+
+The repository's validator does not check every rule of the problem's definition: it does not require a patient's services to share one time window or to be given by different caregivers, and its simultaneous-start check cannot fail. We therefore also checked each solution with our own checker (not included here) against the following rules of the problem definition in Ceschia et al. (2027): every required service is delivered exactly once by a qualified caregiver; all services of a patient fall within one of that patient's time windows; a patient's two services are given by two different caregivers, and simultaneous services start together; travel times and service durations are respected; and every caregiver returns to the depot within the shift.
+
 ## Hospital timetabling: IHTP (IHTC-2024)
 
 | Instance | Listed best on 15 Dec 2026 | This solution |
@@ -71,7 +86,7 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 
 ## Withdrawn
 
-Version 1.2 included a solution for UHHC instance K2. It has been withdrawn: it places some of a patient's services in different time windows, which the problem's definition does not allow, although the repository's validator accepted it.
+Version 1.2 included a solution for UHHC instance K2. It was withdrawn in version 1.3: for two patients it places the patient's two services in different time windows, which the problem's definition does not allow (all services of a patient must fall within the same time window), although the repository's validator accepted it.
 
 ## Licence
 
