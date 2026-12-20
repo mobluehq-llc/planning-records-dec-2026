@@ -1,0 +1,90 @@
+{'total_tardiness': 0, 'total_waiting_time': 103, 'total_extra_time': 0, 'workload_balance': 22}
+Solution correcly validated
+About to summurize the solution information
+*** TRAVELLED DISTANCES ***
+Distances of caregiver c1 are: [80, 117, 76, 36, 14, 72] (total: 395)
+Distances of caregiver c2 are: [8, 68, 39, 78, 81, 70, 10] (total: 354)
+Distances of caregiver c3 are: [79, 12, 39, 49, 15, 6, 95, 59] (total: 354)
+Distances of caregiver c4 are: [8, 38, 55, 24, 68, 74, 21, 62] (total: 350)
+Distances of caregiver c5 are: [80, 57, 64, 14, 37, 26, 44, 4, 7] (total: 333)
+*** TARDINESS ***
+*** WAITING TIMES ***
+Caregiver c1 is waiting 11 time units at patient p9 (arrival: 80, start: 91, end: 107)
+Caregiver c1 is waiting 13 time units at patient p23 (arrival: 224, start: 237, end: 249)
+Caregiver c1 is waiting 1 time units at patient p21 (arrival: 325, start: 326, end: 337)
+(Not counting as waiting time) Caregiver c1 is at patient p6 (arrival: 373, start: 373, end: 392)
+(Not counting as waiting time) Caregiver c1 is at patient p19 (arrival: 406, start: 406, end: 426)
+Caregiver c2 is waiting 13 time units at patient p24 (arrival: 8, start: 21, end: 41)
+(Not counting as waiting time) Caregiver c2 is at patient p1 (arrival: 109, start: 109, end: 124)
+(Not counting as waiting time) Caregiver c2 is at patient p14 (arrival: 163, start: 163, end: 178)
+Caregiver c2 is waiting 3 time units at patient p22 (arrival: 256, start: 259, end: 276)
+Caregiver c2 is waiting 19 time units at patient p3 (arrival: 357, start: 376, end: 396)
+(Not counting as waiting time) Caregiver c2 is at patient p13 (arrival: 466, start: 466, end: 486)
+(Not counting as waiting time) Caregiver c3 is at patient p12 (arrival: 79, start: 79, end: 97)
+(Not counting as waiting time) Caregiver c3 is at patient p7 (arrival: 109, start: 109, end: 119)
+Caregiver c3 is waiting 5 time units at patient p14 (arrival: 158, start: 163, end: 180)
+(Not counting as waiting time) Caregiver c3 is at patient p16 (arrival: 229, start: 229, end: 246)
+(Not counting as waiting time) Caregiver c3 is at patient p25 (arrival: 261, start: 261, end: 279)
+(Not counting as waiting time) Caregiver c3 is at patient p11 (arrival: 285, start: 285, end: 300)
+Caregiver c3 is waiting 7 time units at patient p18 (arrival: 395, start: 402, end: 417)
+Caregiver c4 is waiting 9 time units at patient p24 (arrival: 8, start: 17, end: 32)
+(Not counting as waiting time) Caregiver c4 is at patient p4 (arrival: 70, start: 70, end: 90)
+(Not counting as waiting time) Caregiver c4 is at patient p15 (arrival: 145, start: 145, end: 163)
+(Not counting as waiting time) Caregiver c4 is at patient p17 (arrival: 187, start: 187, end: 201)
+Caregiver c4 is waiting 8 time units at patient p23 (arrival: 269, start: 277, end: 296)
+Caregiver c4 is waiting 3 time units at patient p6 (arrival: 370, start: 373, end: 387)
+(Not counting as waiting time) Caregiver c4 is at patient p8 (arrival: 408, start: 408, end: 428)
+Caregiver c5 is waiting 11 time units at patient p9 (arrival: 80, start: 91, end: 109)
+(Not counting as waiting time) Caregiver c5 is at patient p1 (arrival: 166, start: 166, end: 178)
+(Not counting as waiting time) Caregiver c5 is at patient p5 (arrival: 242, start: 242, end: 258)
+(Not counting as waiting time) Caregiver c5 is at patient p2 (arrival: 272, start: 272, end: 289)
+(Not counting as waiting time) Caregiver c5 is at patient p21 (arrival: 326, start: 326, end: 344)
+(Not counting as waiting time) Caregiver c5 is at patient p10 (arrival: 370, start: 370, end: 383)
+(Not counting as waiting time) Caregiver c5 is at patient p13 (arrival: 427, start: 427, end: 446)
+(Not counting as waiting time) Caregiver c5 is at patient p20 (arrival: 450, start: 450, end: 466)
+*** EXTRA TIME ***
+*** INCOMPATIBILITIES ***
+*** IDLE TIMES ***
+Caregiver c1 has an idle time of 127.
+Caregiver c2 has an idle time of 139, which corresponds to the maximum.
+Caregiver c3 has an idle time of 136.
+Caregiver c4 has an idle time of 130.
+Caregiver c5 has an idle time of 138.
+*** SERVICE TIMES ***
+Caregiver c1 is at service for the following times: 78
+Caregiver c2 is at service for the following times: 107
+Caregiver c3 is at service for the following times: 110
+Caregiver c4 is at service for the following times: 120
+Caregiver c5 is at service for the following times: 129
+*** WORKLOAD ***
+Caregiver c1 has a workload of : 473
+Caregiver c2 has a workload of : 461
+Caregiver c3 has a workload of : 464
+Caregiver c4 has a workload of : 470
+Caregiver c5 has a workload of : 462
+*** QUALIFICATIONS ***
+*** PREFERENCES ***
+*** OPTIONAL PATIENTS ***
+*** MISSED LUNCHES ***
+Cost computed by validator are:
+non_visited_optional_patients.....   0 ..... (0 x 0)
+total_tardiness...................   0 ..... (1 x 0)
+max_tardiness.....................   0 ..... (0 x 0)
+traveled_distance.................   0 ..... (0 x 1786)
+total_extra_time..................   0 ..... (1 x 0)
+max_idle_time.....................   0 ..... (0 x 139)
+total_waiting_time................ 103 ..... (1 x 103)
+max_waiting_time..................   0 ..... (0 x (19,))
+workload_balance..................  22 ..... (1 x 22)
+total_working_time................   0 ..... (0 x 2330)
+incompatible_caregiver............   0 ..... (0 x 0)
+preferred_caregiver...............   0 ..... (0 x 0)
+qualifications....................   0 ..... (0 x 0)
+missed_lunch_breaks...............   0 ..... (0 x 0)
+Total............................. 125 ..... (-)
+About to check the costs of your solution:
+Cost related to total_tardiness is consistent [ 0 vs. 0 (1 x 0) ]
+Cost related to total_extra_time is consistent [ 0 vs. 0 (1 x 0) ]
+Cost related to total_waiting_time is consistent [ 103 vs. 103 (1 x 103) ]
+Cost related to workload_balance is consistent [ 22 vs. 22 (1 x 22) ]
+COSTS {"non_visited_optional_patients": "0  (0 x 0)", "total_tardiness": "0  (1 x 0)", "max_tardiness": "0  (0 x 0)", "traveled_distance": "0  (0 x 1786)", "total_extra_time": "0  (1 x 0)", "max_idle_time": "0  (0 x 139)", "total_waiting_time": "103  (1 x 103)", "max_waiting_time": "0  (0 x (19,))", "workload_balance": "22  (1 x 22)", "total_working_time": "0  (0 x 2330)", "incompatible_caregiver": "0  (0 x 0)", "preferred_caregiver": "0  (0 x 0)", "qualifications": "0  (0 x 0)", "missed_lunch_breaks": "0  (0 x 0)", "Total": "125 (-)"}
