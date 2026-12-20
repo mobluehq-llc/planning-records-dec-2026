@@ -1,7 +1,7 @@
 {
   "title": "Planning benchmark solutions, December 2026: home health care routing (38 Mankowska instances, 15 UHHC instances), IHTP hospital timetabling (i10, i15) and PESPlib railway timetabling (R2L2, R3L4, R4L1, R4L3)",
   "upload_type": "dataset",
-  "version": "v1.9",
+  "version": "v1.10",
   "description": "<p>To our knowledge, solutions below the best published or listed values on 38 home health care routing instances (Mankowska et al. 2014, compared with Ceschia et al. 2026 and the hhcrsp repository), fifteen UHHC home health care instances (nine from Bazirha et al. 2023a and six from the new dataset of Ceschia et al. 2027; all compared with Tables 9 and 10 of Ceschia et al. 2027), two IHTP hospital timetabling instances and four PESPlib railway timetabling instances. Each passes the benchmark's own validator. Some were improved starting from solutions in the hhcrsp and UHHC repositories, and the R4L3 solution was improved starting from the PESPlib solution by Ramos listed at the time. The UHHC K2 solution of version 1.2 remains withdrawn. Found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers.</p>",
   "creators": [
     {
