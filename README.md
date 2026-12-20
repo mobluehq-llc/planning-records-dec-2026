@@ -76,14 +76,18 @@ The repository's validator does not check every rule of the problem's definition
 
 | Instance | Best published (Ceschia et al. 2027, Table 10) | Lower bound (Table 10) | This solution |
 |---|---|---|---|
-| i-083 | 12,831 | 7,349 | 12,018 |
-| i-164 | 58,873 | none | 57,839 |
-| i-235 | 4,702 | 1,913 | 4,228 |
-| i-316 | 10,196 | 9,063 | 9,899 |
-| i-414 | 33,457 | 24,660 | 32,022 |
-| i-446 | 21,463 | 15,965 | 21,037 |
+| i-054 | 65,188 | none | 61,620 |
+| i-077 | 16,164 | none | 15,167 |
+| i-083 | 12,831 | 7,349 | 11,588 |
+| i-126 | 47,475 | none | 44,594 |
+| i-164 | 58,873 | none | 56,007 |
+| i-219 | 11,086 | none | 10,914 |
+| i-235 | 4,702 | 1,913 | 4,156 |
+| i-316 | 10,196 | 9,063 | 9,871 |
+| i-414 | 33,457 | 24,660 | 31,110 |
+| i-446 | 21,463 | 15,965 | 20,734 |
 
-The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; and lunch breaks start within their window. The i-235 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-235.sol.json`, 4,702, the value in Table 10); versions 1.7 to 1.10 wrongly said it was not built from a repository solution. None of the other five was built from a repository solution. The i-083 solution (12,018) and the i-446 solution (21,037) replace earlier ones (12,070 and 21,308).
+The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; and lunch breaks start within their window. The i-235 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-235.sol.json`, 4,702, the value in Table 10); versions 1.7 to 1.10 wrongly said it was not built from a repository solution. None of the other nine was built from a repository solution. The i-083, i-164, i-235, i-316, i-414 and i-446 solutions replace earlier ones (12,018, 57,839, 4,228, 9,899, 32,022 and 21,037).
 
 ## Hospital timetabling: IHTP (IHTC-2024)
 
