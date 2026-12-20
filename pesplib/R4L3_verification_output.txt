@@ -1,4 +1,3 @@
 PESPlib verification.cpp (from https://timpasslib.aalto.fi/pesplib.html), instance R4L3, run on R4L3_Timetable.csv converted to activity durations (see README):
-Calculating cycles...   (progress percentage output omitted)
 Timetable is feasible.
-Objective is 43243881
+Objective is 43240650

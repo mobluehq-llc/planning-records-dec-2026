@@ -1,6 +1,6 @@
 # Planning benchmark solutions, December 2026
 
-Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp and UHHC repositories.
+Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling and railway timetabling. Each file can be checked with the benchmark's own validator. The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp and UHHC repositories, and the R4L3 solution was improved starting from the PESPlib solution by Ramos listed at the time.
 
 ## Home health care routing and scheduling (Mankowska et al. 2014)
 
@@ -59,13 +59,25 @@ We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
 | K4 | 381 | 84 | 349 |
 | K6 | 219 | 82.5 | 217.5 |
 | L2 | 90 | none | 86.5 |
-| L3 | 121.5 | none | 91 |
+| L3 | 121.5 | none | 52.5 |
+| L4 | 403 | none | 384.5 |
 | L6 | 429 | none | 374.5 |
 | N2001 (Table 9: N 200 p) | 138 | none | 105 |
 
-The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare; the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 182 / 2 = 91; K4: 698 / 2 = 349). For L2, L3, L6 and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. Each solution except K4 was improved starting from a solution in the UHHC repository (CC BY 4.0), by the authors of the 2027 paper. K4 was not built from a repository solution.
+The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare; the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 105 / 2 = 52.5; K4: 698 / 2 = 349; L4: 769 / 2 = 384.5). For L2, L3, L4, L6 and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, K6, L2, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K4, L3 and L4 were not. The L3 solution (52.5; validator total 105) replaces the earlier one (91).
 
 The repository's validator does not check every rule of the problem's definition: it does not require a patient's services to share one time window or to be given by different caregivers, and its simultaneous-start check cannot fail. We therefore also checked each solution with our own checker (not included here) against the following rules of the problem definition in Ceschia et al. (2027): every required service is delivered exactly once by a qualified caregiver; all services of a patient fall within one of that patient's time windows; a patient's two services are given by two different caregivers, and simultaneous services start together; travel times and service durations are respected; and every caregiver returns to the depot within the shift.
+
+## Unified home health care routing (UHHC): the new dataset of Ceschia et al. (2027)
+
+| Instance | Best published (Ceschia et al. 2027, Table 10) | Lower bound (Table 10) | This solution |
+|---|---|---|---|
+| i-083 | 12,831 | 7,349 | 12,070 |
+| i-235 | 4,702 | 1,913 | 4,228 |
+| i-316 | 10,196 | 9,063 | 9,899 |
+| i-414 | 33,457 | 24,660 | 32,022 |
+
+The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient delivered once by a qualified caregiver; travel times and service durations respected; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services starting together and sequential ones within their stated gap; and lunch breaks starting within their window. None of the four was built from a repository solution.
 
 ## Hospital timetabling: IHTP (IHTC-2024)
 
@@ -83,9 +95,9 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 | R2L2 | 38,783,647 | 38,773,694 | 15 Dec 2026 |
 | R3L4 | 31,553,558 | 31,551,440 | 19 Dec 2026 |
 | R4L1 | 46,345,944 | 46,345,460 | 19 Dec 2026 |
-| R4L3 | 43,245,224 | 43,243,881 | 19 Dec 2026 |
+| R4L3 | 43,245,224 | 43,240,650 | 19 Dec 2026 |
 
-`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). As of 19 Dec 2026 none of these four solutions is yet listed by TimPassLib; the comparison is with the values listed on the day each was sent, all by Ramos.
+`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R4L3 solution (43,240,650) was improved starting from the listed solution by Ramos (43,245,224). It replaces the 43,243,881 solution of version 1.6; both were sent on 19 Dec 2026, and the earlier one was not listed. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). As of 19 Dec 2026 none of these four solutions is yet listed by TimPassLib; the comparison is with the values listed on the day each was sent, all by Ramos.
 
 ## Withdrawn
 
