@@ -78,12 +78,14 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 
 ## Railway timetabling: PESPlib
 
-| Instance | Listed best on 15 Dec 2026 | This solution |
-|---|---|---|
-| R2L2 | 38,783,647 | 38,773,694 |
-| R3L4 | 31,553,558 | 31,552,348 |
+| Instance | Listed best when sent | This solution | Sent to TimPassLib |
+|---|---|---|---|
+| R2L2 | 38,783,647 | 38,773,694 | 15 Dec 2026 |
+| R3L4 | 31,553,558 | 31,551,440 | 19 Dec 2026 |
+| R4L1 | 46,345,944 | 46,345,460 | 19 Dec 2026 |
+| R4L3 | 43,245,224 | 43,243,881 | 19 Dec 2026 |
 
-`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4). PESPlib's verification program (verification.cpp) reports each feasible with the objective shown; its output is in `pesplib/`. Both were sent to TimPassLib, https://timpasslib.aalto.fi/pesplib.html, on 15 Dec 2026.
+`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). As of 19 Dec 2026 none of these four solutions is yet listed by TimPassLib; the comparison is with the values listed on the day each was sent, all by Ramos.
 
 ## Withdrawn
 
