@@ -15,7 +15,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | D4 | InstanzCPLEX_HCSRP_75_4 | 770.60 | paper | 767.714 |
 | D5 | InstanzCPLEX_HCSRP_75_5 | 651.65 | paper | 649.714 |
 | D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.722 |
-| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.716 |
+| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.428 |
 | D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 647.733 |
 | D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.828 |
 | D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.653 |
@@ -49,7 +49,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1736.828 |
 | G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1630.903 |
 
-We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
+We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D7 solution (563.428) replaces the earlier one (563.716).
 
 ## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
 
@@ -58,26 +58,28 @@ We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers.
 | K1 | 77 | 38 | 75 |
 | K4 | 381 | 84 | 349 |
 | K6 | 219 | 82.5 | 217.5 |
-| L2 | 90 | none | 86.5 |
+| L2 | 90 | none | 85 |
 | L3 | 121.5 | none | 52.5 |
 | L4 | 403 | none | 384.5 |
 | L6 | 429 | none | 374.5 |
+| L8 | 128.5 | 0 | 118 |
 | N2001 (Table 9: N 200 p) | 138 | none | 105 |
 
-The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare; the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 105 / 2 = 52.5; K4: 698 / 2 = 349; L4: 769 / 2 = 384.5). For L2, L3, L4, L6 and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, K6, L2, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K4, L3 and L4 were not. The L3 solution (52.5; validator total 105) replaces the earlier one (91).
+The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare; the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 105 / 2 = 52.5; K4: 698 / 2 = 349; L8: 236 / 2 = 118). For L2, L3, L4, L6 and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. For L8, one exact method reports a lower bound of 0 and an upper bound of 281; the best published value, 128.5, is from simulated annealing. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, K6, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K4, L2, L3, L4 and L8 were not. The L3 solution (52.5; validator total 105) replaces the earlier one (91), and the L2 solution (85; validator total 170) replaces the earlier one (86.5).
 
-The repository's validator does not check every rule of the problem's definition: it does not require a patient's services to share one time window or to be given by different caregivers, and its simultaneous-start check cannot fail. We therefore also checked each solution with our own checker (not included here) against the following rules of the problem definition in Ceschia et al. (2027): every required service is delivered exactly once by a qualified caregiver; all services of a patient fall within one of that patient's time windows; a patient's two services are given by two different caregivers, and simultaneous services start together; travel times and service durations are respected; and every caregiver returns to the depot within the shift.
+The repository's validator does not check every rule of the problem's definition: it does not require a patient's services to share one time window or to be given by different caregivers, and its simultaneous-start check cannot fail. We therefore also checked each solution with our own checker (not included here) against the following rules of the problem definition in Ceschia et al. (2027): every required service is delivered exactly once by a qualified caregiver; all services of a patient fall within one of that patient's time windows; a patient's two services are given by two different caregivers, and simultaneous services start together; travel times are respected and each visit lasts exactly its service duration; and every caregiver returns to the depot within the shift.
 
 ## Unified home health care routing (UHHC): the new dataset of Ceschia et al. (2027)
 
 | Instance | Best published (Ceschia et al. 2027, Table 10) | Lower bound (Table 10) | This solution |
 |---|---|---|---|
-| i-083 | 12,831 | 7,349 | 12,070 |
+| i-083 | 12,831 | 7,349 | 12,018 |
+| i-164 | 58,873 | none | 57,839 |
 | i-235 | 4,702 | 1,913 | 4,228 |
 | i-316 | 10,196 | 9,063 | 9,899 |
 | i-414 | 33,457 | 24,660 | 32,022 |
 
-The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient delivered once by a qualified caregiver; travel times and service durations respected; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services starting together and sequential ones within their stated gap; and lunch breaks starting within their window. None of the four was built from a repository solution.
+The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; and lunch breaks start within their window. None of the five was built from a repository solution. The i-083 solution (12,018) replaces the earlier one (12,070).
 
 ## Hospital timetabling: IHTP (IHTC-2024)
 
