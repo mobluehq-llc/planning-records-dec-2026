@@ -83,7 +83,7 @@ The repository's validator does not check every rule of the problem's definition
 | i-083 | 12,831 | 7,349 | 11,588 |
 | i-126 | 47,475 | none | 44,594 |
 | i-164 | 58,873 | none | 56,007 |
-| i-219 | 11,086 | none | 10,914 |
+| i-219 | 11,086 | none | 10,911 |
 | i-235 | 4,702 | 1,913 | 4,156 |
 | i-316 | 10,196 | 9,063 | 9,871 |
 | i-414 | 33,457 | 24,660 | 31,110 |
