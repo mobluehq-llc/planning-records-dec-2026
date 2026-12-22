@@ -107,42 +107,6 @@
      "service_id": "s1",
      "arrival_time": 210.0,
      "departure_time": 227.0
-    },
-    {
-     "patient_id": "p33",
-     "service_id": "s1",
-     "arrival_time": 273.648,
-     "departure_time": 290.648
-    },
-    {
-     "patient_id": "p90",
-     "service_id": "s1",
-     "arrival_time": 299.192,
-     "departure_time": 316.192
-    },
-    {
-     "patient_id": "p26",
-     "service_id": "s1",
-     "arrival_time": 338.446,
-     "departure_time": 355.446
-    },
-    {
-     "patient_id": "p61",
-     "service_id": "s1",
-     "arrival_time": 365.644,
-     "departure_time": 382.644
-    },
-    {
-     "patient_id": "p55",
-     "service_id": "s1",
-     "arrival_time": 438.0,
-     "departure_time": 455.0
-    },
-    {
-     "patient_id": "p31",
-     "service_id": "s1",
-     "arrival_time": 486.0,
-     "departure_time": 503.0
     }
    ]
   },
@@ -162,14 +126,14 @@
     {
      "patient_id": "p16",
      "service_id": "s3",
-     "arrival_time": 121.353,
-     "departure_time": 138.353
+     "arrival_time": 109.105,
+     "departure_time": 126.105
     },
     {
      "patient_id": "p87",
      "service_id": "s1",
-     "arrival_time": 163.778,
-     "departure_time": 180.778
+     "arrival_time": 163.035,
+     "departure_time": 180.035
     },
     {
      "patient_id": "p58",
@@ -178,16 +142,22 @@
      "departure_time": 229.0
     },
     {
+     "patient_id": "p33",
+     "service_id": "s1",
+     "arrival_time": 249.0,
+     "departure_time": 266.0
+    },
+    {
      "patient_id": "p96",
      "service_id": "s3",
-     "arrival_time": 278.985,
-     "departure_time": 295.985
+     "arrival_time": 297.401,
+     "departure_time": 314.401
     },
     {
      "patient_id": "p28",
      "service_id": "s3",
-     "arrival_time": 314.233,
-     "departure_time": 331.233
+     "arrival_time": 332.649,
+     "departure_time": 349.649
     }
    ]
   },
@@ -197,14 +167,14 @@
     {
      "patient_id": "p42",
      "service_id": "s3",
-     "arrival_time": 56.82,
-     "departure_time": 73.82
+     "arrival_time": 24.166,
+     "departure_time": 41.166
     },
     {
      "patient_id": "p54",
      "service_id": "s2",
-     "arrival_time": 85.0,
-     "departure_time": 102.0
+     "arrival_time": 52.346,
+     "departure_time": 69.346
     },
     {
      "patient_id": "p64",
@@ -249,28 +219,46 @@
      "departure_time": 301.309
     },
     {
+     "patient_id": "p61",
+     "service_id": "s1",
+     "arrival_time": 365.645,
+     "departure_time": 382.645
+    },
+    {
+     "patient_id": "p26",
+     "service_id": "s1",
+     "arrival_time": 392.843,
+     "departure_time": 409.843
+    },
+    {
+     "patient_id": "p55",
+     "service_id": "s1",
+     "arrival_time": 438.0,
+     "departure_time": 455.0
+    },
+    {
      "patient_id": "p44",
      "service_id": "s3",
-     "arrival_time": 410.0,
-     "departure_time": 427.0
+     "arrival_time": 461.403,
+     "departure_time": 478.403
     },
     {
      "patient_id": "p53",
      "service_id": "s1",
-     "arrival_time": 468.0,
-     "departure_time": 485.0
+     "arrival_time": 493.635,
+     "departure_time": 510.635
     },
     {
      "patient_id": "p60",
      "service_id": "s3",
-     "arrival_time": 501.401,
-     "departure_time": 518.401
+     "arrival_time": 527.036,
+     "departure_time": 544.036
     },
     {
      "patient_id": "p93",
      "service_id": "s2",
-     "arrival_time": 531.05,
-     "departure_time": 548.05
+     "arrival_time": 556.685,
+     "departure_time": 573.685
     }
    ]
   },
@@ -310,20 +298,26 @@
     {
      "patient_id": "p56",
      "service_id": "s1",
-     "arrival_time": 246.0,
-     "departure_time": 263.0
+     "arrival_time": 236.092,
+     "departure_time": 253.092
     },
     {
      "patient_id": "p1",
      "service_id": "s2",
-     "arrival_time": 289.749,
-     "departure_time": 306.749
+     "arrival_time": 278.587,
+     "departure_time": 295.587
+    },
+    {
+     "patient_id": "p90",
+     "service_id": "s1",
+     "arrival_time": 299.193,
+     "departure_time": 316.193
     },
     {
      "patient_id": "p30",
      "service_id": "s2",
-     "arrival_time": 334.82,
-     "departure_time": 351.82
+     "arrival_time": 342.669,
+     "departure_time": 359.669
     },
     {
      "patient_id": "p69",
@@ -336,6 +330,12 @@
      "service_id": "s1",
      "arrival_time": 418.18,
      "departure_time": 435.18
+    },
+    {
+     "patient_id": "p31",
+     "service_id": "s1",
+     "arrival_time": 461.581,
+     "departure_time": 478.581
     },
     {
      "patient_id": "p94",
@@ -351,14 +351,14 @@
     {
      "patient_id": "p81",
      "service_id": "s6",
-     "arrival_time": 69.058,
-     "departure_time": 86.058
+     "arrival_time": 79.009,
+     "departure_time": 96.009
     },
     {
      "patient_id": "p67",
      "service_id": "s6",
-     "arrival_time": 147.235,
-     "departure_time": 164.235
+     "arrival_time": 145.134,
+     "departure_time": 162.134
     },
     {
      "patient_id": "p75",
@@ -387,20 +387,20 @@
     {
      "patient_id": "p37",
      "service_id": "s6",
-     "arrival_time": 434.309,
-     "departure_time": 451.309
+     "arrival_time": 358.642,
+     "departure_time": 375.642
     },
     {
      "patient_id": "p29",
      "service_id": "s4",
-     "arrival_time": 458.017,
-     "departure_time": 475.017
+     "arrival_time": 393.0,
+     "departure_time": 410.0
     },
     {
      "patient_id": "p40",
      "service_id": "s6",
-     "arrival_time": 482.017,
-     "departure_time": 499.017
+     "arrival_time": 431.0,
+     "departure_time": 448.0
     }
    ]
   },
@@ -410,36 +410,36 @@
     {
      "patient_id": "p97",
      "service_id": "s5",
-     "arrival_time": 75.0,
-     "departure_time": 92.0
+     "arrival_time": 77.0,
+     "departure_time": 94.0
     },
     {
      "patient_id": "p2",
      "service_id": "s5",
-     "arrival_time": 114.136,
-     "departure_time": 131.136
+     "arrival_time": 157.717,
+     "departure_time": 174.717
     },
     {
      "patient_id": "p5",
      "service_id": "s6",
-     "arrival_time": 194.427,
-     "departure_time": 211.427
+     "arrival_time": 188.318,
+     "departure_time": 205.318
     },
     {
      "patient_id": "p76",
      "service_id": "s6",
-     "arrival_time": 219.172,
-     "departure_time": 236.172
+     "arrival_time": 219.0,
+     "departure_time": 236.0
     },
     {
      "patient_id": "p48",
      "service_id": "s6",
-     "arrival_time": 240.172,
-     "departure_time": 257.172
+     "arrival_time": 240.0,
+     "departure_time": 257.0
     },
     {
      "patient_id": "p80",
-     "service_id": "s6",
+     "service_id": "s5",
      "arrival_time": 285.493,
      "departure_time": 302.493
     },
@@ -564,8 +564,8 @@
     {
      "patient_id": "p76",
      "service_id": "s4",
-     "arrival_time": 219.172,
-     "departure_time": 236.172
+     "arrival_time": 219.0,
+     "departure_time": 236.0
     },
     {
      "patient_id": "p17",
@@ -575,7 +575,7 @@
     },
     {
      "patient_id": "p80",
-     "service_id": "s5",
+     "service_id": "s6",
      "arrival_time": 285.493,
      "departure_time": 302.493
     },
@@ -600,14 +600,14 @@
     {
      "patient_id": "p14",
      "service_id": "s5",
-     "arrival_time": 421.28,
-     "departure_time": 438.28
+     "arrival_time": 419.856,
+     "departure_time": 436.856
     },
     {
      "patient_id": "p93",
      "service_id": "s5",
-     "arrival_time": 550.05,
-     "departure_time": 567.05
+     "arrival_time": 575.685,
+     "departure_time": 592.685
     }
    ]
   },
@@ -621,26 +621,26 @@
     {
      "patient_id": "p52",
      "service_id": "s5",
-     "arrival_time": 44.598,
-     "departure_time": 61.598
+     "arrival_time": 57.009,
+     "departure_time": 74.009
     },
     {
      "patient_id": "p81",
      "service_id": "s5",
-     "arrival_time": 69.058,
-     "departure_time": 86.058
+     "arrival_time": 79.009,
+     "departure_time": 96.009
     },
     {
      "patient_id": "p68",
      "service_id": "s5",
-     "arrival_time": 123.845,
-     "departure_time": 140.845
+     "arrival_time": 121.951,
+     "departure_time": 138.951
     },
     {
      "patient_id": "p22",
      "service_id": "s5",
-     "arrival_time": 157.0,
-     "departure_time": 174.0
+     "arrival_time": 155.106,
+     "departure_time": 172.106
     },
     {
      "patient_id": "p75",
@@ -821,8 +821,8 @@
     {
      "patient_id": "p3",
      "service_id": "s5",
-     "arrival_time": 320.952,
-     "departure_time": 337.952
+     "arrival_time": 268.0,
+     "departure_time": 285.0
     },
     {
      "patient_id": "p85",

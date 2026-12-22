@@ -15,7 +15,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.722 |
 | D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.332 |
 | D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 645.917 |
-| D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.828 |
+| D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.816 |
 | D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.653 |
 | E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.196 |
 | E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 777.748 |
@@ -25,7 +25,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | E6 | InstanzVNS_HCSRP_100_6 | 748.906 | repository | 740.958 |
 | E7 | InstanzVNS_HCSRP_100_7 | 679.048 | repository | 677.385 |
 | E8 | InstanzVNS_HCSRP_100_8 | 707.114 | repository | 706.174 |
-| E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 838.623 |
+| E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 829.535 |
 | F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1224.479 |
 | F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1195.234 |
 | F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1123.270 |
@@ -49,7 +49,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 
 Correction: versions 1.0 to 1.18 also listed B6 (440.929), D3 (612.869) and D5 (649.714) as below the best published values. That was wrong. Montemanni, Ceschia and Schaerf (2025, available online 5 December 2024) had already reported 440.9, 612.9 and 649.7 for them. Rounded to one decimal, our values are the same. We had not compared with that paper. The three have been removed.
 
-We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), and the D7 and D8 solutions (563.332, 645.917) replace earlier ones (563.428, 647.733).
+We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 and D8 solutions (563.332, 645.917) replace earlier ones (563.428, 647.733), and the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623).
 
 ## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
 
