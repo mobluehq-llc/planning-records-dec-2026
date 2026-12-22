@@ -13,11 +13,11 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | C6 | InstanzCPLEX_HCSRP_50_6 | 813.25 | paper | 811.053 |
 | D4 | InstanzCPLEX_HCSRP_75_4 | 770.60 | paper | 761.581 |
 | D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.722 |
-| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.332 |
+| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.008 |
 | D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 645.917 |
 | D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.816 |
 | D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.653 |
-| E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.196 |
+| E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.026 |
 | E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 777.748 |
 | E3 | InstanzVNS_HCSRP_100_3 | 757.834 | repository | 753.206 |
 | E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 670.839 |
@@ -26,18 +26,18 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | E7 | InstanzVNS_HCSRP_100_7 | 679.048 | repository | 677.385 |
 | E8 | InstanzVNS_HCSRP_100_8 | 707.114 | repository | 706.174 |
 | E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 829.535 |
-| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1224.479 |
+| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1221.610 |
 | F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1195.234 |
 | F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1123.270 |
 | F4 | InstanzVNS_HCSRP_200_4 | 1027.68 | paper | 1026.561 |
 | F5 | InstanzVNS_HCSRP_200_5 | 1191.46 | repository | 1190.778 |
 | F6 | InstanzVNS_HCSRP_200_6 | 1219.84 | repository | 1216.531 |
-| F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1041.420 |
+| F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1038.735 |
 | F8 | InstanzVNS_HCSRP_200_8 | 1070.92 | repository | 1056.390 |
 | F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1177.866 |
 | F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1256.937 |
 | G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1641.246 |
-| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1566.994 |
+| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1566.528 |
 | G3 | InstanzVNS_HCSRP_300_3 | 1379.68 | repository | 1377.235 |
 | G4 | InstanzVNS_HCSRP_300_4 | 1418.59 | repository | 1414.057 |
 | G5 | InstanzVNS_HCSRP_300_5 | 1540.88 | repository | 1521.714 |
@@ -49,7 +49,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 
 Correction: versions 1.0 to 1.18 also listed B6 (440.929), D3 (612.869) and D5 (649.714) as below the best published values. That was wrong. Montemanni, Ceschia and Schaerf (2025, available online 5 December 2024) had already reported 440.9, 612.9 and 649.7 for them. Rounded to one decimal, our values are the same. We had not compared with that paper. The three have been removed.
 
-We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 and D8 solutions (563.332, 645.917) replace earlier ones (563.428, 647.733), and the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623).
+We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution (563.008) replaces earlier ones (563.428, then 563.332), the D8 solution (645.917) replaces an earlier one (647.733), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1, F1, F7 and G2 solutions (1255.026, 1221.610, 1038.735, 1566.528) replace earlier ones (1255.196, 1224.479, 1041.420, 1566.994).
 
 ## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
 
@@ -62,7 +62,7 @@ We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D4 so
 | K6 | 219 | 82.5 | 206.5 |
 | K8 | 61.5 | 39 | 46 |
 | K9 | 98 | 40.5 | 95.5 |
-| L1 | 152 | 0 | 119 |
+| L1 | 152 | 0 | 118.5 |
 | L2 | 90 | none | 41.5 |
 | L3 | 121.5 | none | 48 |
 | L4 | 403 | none | 277.5 |
@@ -70,9 +70,9 @@ We have sent four of these (E1, E4, F1, G6) to the hhcrsp maintainers. The D4 so
 | L6 | 429 | none | 374.5 |
 | L8 | 128.5 | 0 | 101.5 |
 | N1001 (Table 9: N 100 p) | 57 | none | 47 |
-| N2001 (Table 9: N 200 p) | 138 | none | 105 |
+| N2001 (Table 9: N 200 p) | 138 | none | 78 |
 
-The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The K2, K5, K8, K9, L2, L3, L4, L8 and N1001 files state their cost components, and the validator reports them consistent with its own; the other files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare. In every case the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 96 / 2 = 48; K4: 698 / 2 = 349; L8: 203 / 2 = 101.5). For L2, L3, L4, L6, N 100 p and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. For L1, L5 and L8, one exact method reports a lower bound of 0 and an upper bound (335.5, 440.5 and 281); the best published values, 152, 202 and 128.5, are from simulated annealing. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K2, K4, K5, K6, K8, K9, L1, L2, L3, L4, L5, L8 and N1001 were not. The L3 solution (48; validator total 96) replaces earlier ones (91, then 52.5), the L2 solution (41.5; validator total 83) replaces earlier ones (86.5, then 85, then 68.5), and the K6 solution (206.5; validator total 413) replaces the earlier one (217.5); the L4 solution (277.5; validator total 555) replaces earlier ones (384.5, then 309), and the L8 solution (101.5; validator total 203) replaces earlier ones (118, then 111). The K8 solution (46; validator total 92) replaces the earlier one (46.5).
+The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The K2, K5, K8, K9, L1, L2, L3, L4, L8 and N1001 files state their cost components, and the validator reports them consistent with its own; the other files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare. In every case the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 96 / 2 = 48; K4: 698 / 2 = 349; L8: 203 / 2 = 101.5). For L2, L3, L4, L6, N 100 p and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. For L1, L5 and L8, one exact method reports a lower bound of 0 and an upper bound (335.5, 440.5 and 281); the best published values, 152, 202 and 128.5, are from simulated annealing. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K2, K4, K5, K6, K8, K9, L1, L2, L3, L4, L5, L8 and N1001 were not. The L3 solution (48; validator total 96) replaces earlier ones (91, then 52.5), the L2 solution (41.5; validator total 83) replaces earlier ones (86.5, then 85, then 68.5), and the K6 solution (206.5; validator total 413) replaces the earlier one (217.5); the L4 solution (277.5; validator total 555) replaces earlier ones (384.5, then 309), and the L8 solution (101.5; validator total 203) replaces earlier ones (118, then 111). The K8 solution (46; validator total 92) replaces the earlier one (46.5). The L1 solution (118.5; validator total 237) replaces the earlier one (119), and the N2001 solution (78; validator total 156) replaces the earlier one (105).
 
 The repository's validator does not check every rule of the problem's definition: it does not require a patient's services to share one time window or to be given by different caregivers, and its simultaneous-start check cannot fail. We therefore also checked each solution with our own checker (not included here) against the following rules of the problem definition in Ceschia et al. (2027): every required service is delivered exactly once by a qualified caregiver; all services of a patient fall within one of that patient's time windows; a patient's two services are given by two different caregivers, and simultaneous services start together; travel times are respected and each visit lasts exactly its service duration; and every caregiver returns to the depot within the shift.
 
@@ -80,19 +80,21 @@ The repository's validator does not check every rule of the problem's definition
 
 | Instance | Best published (Ceschia et al. 2027, Table 10) | Lower bound (Table 10) | This solution |
 |---|---|---|---|
-| i-054 | 65,188 | none | 59,301 |
+| i-054 | 65,188 | none | 56,890 |
 | i-077 | 16,164 | none | 15,167 |
 | i-083 | 12,831 | 7,349 | 11,588 |
-| i-126 | 47,475 | none | 44,594 |
-| i-164 | 58,873 | none | 55,175 |
-| i-219 | 11,086 | none | 10,570 |
+| i-100 | 14,744 | 14,538 | 14,676 |
+| i-126 | 47,475 | none | 42,279 |
+| i-164 | 58,873 | none | 53,121 |
+| i-219 | 11,086 | none | 10,131 |
 | i-235 | 4,702 | 1,913 | 3,721 |
 | i-316 | 10,196 | 9,063 | 9,871 |
+| i-360 | 46,205 | none | 43,681 |
 | i-369 | 25,225 | 16,402 | 23,865 |
-| i-414 | 33,457 | 24,660 | 30,162 |
+| i-414 | 33,457 | 24,660 | 30,062 |
 | i-446 | 21,463 | 15,965 | 20,734 |
 
-The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; and lunch breaks start within their window. The i-235 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-235.sol.json`, 4,702, the value in Table 10); versions 1.7 to 1.10 wrongly said it was not built from a repository solution. None of the other ten was built from a repository solution. The i-054, i-083, i-164, i-219, i-235, i-316, i-414 and i-446 solutions replace earlier ones (61,620, 12,018, 56,007, 10,839, 4,156, 9,899, 31,110 and 21,037). In the i-219 solution caregiver c18 makes no visits and takes lunch at the depot; the validator accepts this and prints a notice. Counting that lunch as missed instead would add 70 (total 10,640).
+The instances are `instances/validation/<instance>.json` in the UHHC repository; the solutions are `uhhc/<instance>.sol.json`. The repository's validator accepts each solution; its output is in `uhhc/<instance>_validator_output.txt`. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; lunch breaks start within their window; and each lunch break is taken at a patient that caregiver visits, or at the depot by a caregiver with no visits. The i-235 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-235.sol.json`, 4,702, the value in Table 10); versions 1.7 to 1.10 wrongly said it was not built from a repository solution. The i-100 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-100.sol.json`, 14,744, the value in Table 10). None of the other eleven was built from a repository solution. For i-100 and i-235 the best published value is the exact method's (CP-SAT) upper bound; simulated annealing's best values are 15,119 and 6,021. The i-054, i-083, i-126, i-164, i-219, i-235, i-316, i-414 and i-446 solutions replace earlier ones (61,620 then 59,301; 12,018; 44,594; 56,007 then 55,175; 10,839 then 10,570; 4,156; 9,899; 31,110 then 30,162; and 21,037).
 
 ## Hospital timetabling: IHTP (IHTC-2024)
 
@@ -105,14 +107,15 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 
 ## Railway timetabling: PESPlib
 
-| Instance | Listed best when sent | This solution | Sent to TimPassLib |
+| Instance | Listed best at comparison | This solution | Sent to TimPassLib |
 |---|---|---|---|
 | R2L2 | 38,783,647 | 38,773,694 | 15 Dec 2026 |
 | R3L4 | 31,553,558 | 31,551,440 | 19 Dec 2026 |
 | R4L1 | 46,345,944 | 46,345,460 | 19 Dec 2026 |
+| R4L2 | 46,062,018 | 46,051,456 | not yet sent |
 | R4L3 | 43,245,224 | 43,240,650 | 19 Dec 2026 |
 
-`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R4L3 solution (43,240,650) was improved starting from the listed solution by Ramos (43,245,224). It replaces the 43,243,881 solution of version 1.6; both were sent on 19 Dec 2026, and the earlier one was not listed. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). As of 19 Dec 2026 none of these four solutions is yet listed by TimPassLib; the comparison is with the values listed on the day each was sent, all by Ramos.
+`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 5,048 for R4L2, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R4L3 solution (43,240,650) was improved starting from the listed solution by Ramos (43,245,224). It replaces the 43,243,881 solution of version 1.6; both were sent on 19 Dec 2026, and the earlier one was not listed. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). As of 19 Dec 2026 none of the four sent solutions (R2L2, R3L4, R4L1, R4L3) was yet listed by TimPassLib; for those the comparison is with the value listed on the day each was sent. R4L2 has not yet been sent; its comparison is with the value listed on 22 Dec 2026. All five listed values are by Ramos.
 
 ## Withdrawn
 
