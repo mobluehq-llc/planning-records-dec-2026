@@ -16,9 +16,9 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.008 |
 | D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 644.546 |
 | D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.816 |
-| D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.653 |
+| D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.598 |
 | E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.026 |
-| E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 777.748 |
+| E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 777.035 |
 | E3 | InstanzVNS_HCSRP_100_3 | 757.834 | repository | 749.923 |
 | E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 670.839 |
 | E5 | InstanzVNS_HCSRP_100_5 | 707.682 | repository | 702.943 |
@@ -34,7 +34,7 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | F6 | InstanzVNS_HCSRP_200_6 | 1219.84 | repository | 1214.107 |
 | F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1033.835 |
 | F8 | InstanzVNS_HCSRP_200_8 | 1070.92 | repository | 1054.146 |
-| F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1169.550 |
+| F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1168.287 |
 | F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1249.709 |
 | G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1635.738 |
 | G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1566.261 |
@@ -45,11 +45,11 @@ Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc
 | G7 | InstanzVNS_HCSRP_300_7 | 1468.5 | repository | 1458.564 |
 | G8 | InstanzVNS_HCSRP_300_8 | 1420.91 | repository | 1410.291 |
 | G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1727.121 |
-| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1616.010 |
+| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1613.753 |
 
 Correction: versions 1.0 to 1.18 also listed B6 (440.929), D3 (612.869) and D5 (649.714) as below the best published values. That was wrong. Montemanni, Ceschia and Schaerf (2025, available online 5 December 2024) had already reported 440.9, 612.9 and 649.7 for them. Rounded to one decimal, our values are the same. We had not compared with that paper. The three have been removed.
 
-Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with cheaper ones; the values they replace were D8 (645.917), E3 (753.206), E8 (706.174), F5 (1190.778), F6 (1216.531), F7 (1038.735), F8 (1056.390), F9 (1177.866), F10 (1256.937), G1 (1641.246), G2 (1566.528), G3 (1377.235), G4 (1414.057), G5 (1521.714), G6 (1599.960), G7 (1466.542), G8 (1413.209), G9 (1736.828), G10 (1630.903). We sent earlier solutions for E1, E4, F1 and G6 to the hhcrsp maintainers; the version 1.27 solutions have not been sent. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution (563.008) replaces earlier ones (563.428, then 563.332), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1 and F1 solutions (1255.026, 1221.610) replace earlier ones (1255.196, 1224.479). Version 1.29 replaces D8 (645.869) and F8 (1055.700) with cheaper solutions (644.546 and 1054.146); neither has been sent to the hhcrsp maintainers. Before version 1.27, D8 was 647.733, then 645.917; F7 was 1041.420, then 1038.735; G2 was 1566.994, then 1566.528.
+Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with cheaper ones; the values they replace were D8 (645.917), E3 (753.206), E8 (706.174), F5 (1190.778), F6 (1216.531), F7 (1038.735), F8 (1056.390), F9 (1177.866), F10 (1256.937), G1 (1641.246), G2 (1566.528), G3 (1377.235), G4 (1414.057), G5 (1521.714), G6 (1599.960), G7 (1466.542), G8 (1413.209), G9 (1736.828), G10 (1630.903). We sent earlier solutions for E1, E4, F1 and G6 to the hhcrsp maintainers, and the version 1.27 solutions on 23 Dec 2026. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution (563.008) replaces earlier ones (563.428, then 563.332), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1 and F1 solutions (1255.026, 1221.610) replace earlier ones (1255.196, 1224.479). Version 1.29 replaces D8 (645.869) and F8 (1055.700) with cheaper solutions (644.546 and 1054.146); both were sent to the hhcrsp maintainers on 23 Dec 2026. Version 1.30 replaces D10 (1148.653), E2 (777.748), F9 (1169.550) and G10 (1616.010) with cheaper solutions (1148.598, 777.035, 1168.287 and 1613.753); these four have not been sent. Before version 1.27, D8 was 647.733, then 645.917; F7 was 1041.420, then 1038.735; G2 was 1566.994, then 1566.528.
 
 ## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
 
