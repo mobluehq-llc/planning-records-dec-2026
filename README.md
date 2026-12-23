@@ -109,21 +109,21 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 
 | Instance | Listed best at comparison | This solution | Sent to TimPassLib |
 |---|---|---|---|
-| R2L2 | 38,783,647 | 38,773,694 | 15 Dec 2026 |
+| R2L2 | 38,783,647 | 38,770,727 | not yet sent |
 | R3L4 | 31,553,558 | 31,551,440 | 19 Dec 2026 |
 | R4L1 | 46,345,944 | 46,345,460 | 19 Dec 2026 |
-| R4L2 | 46,062,018 | 46,051,456 | not yet sent |
+| R4L2 | 46,062,018 | 46,051,456 | 22 Dec 2026 |
 | R4L3 | 43,245,224 | 43,240,650 | 19 Dec 2026 |
 
-`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 5,048 for R4L2, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R4L3 solution (43,240,650) was improved starting from the listed solution by Ramos (43,245,224). It replaces the 43,243,881 solution of version 1.6; both were sent on 19 Dec 2026, and the earlier one was not listed. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). As of 19 Dec 2026 none of the four sent solutions (R2L2, R3L4, R4L1, R4L3) was yet listed by TimPassLib; for those the comparison is with the value listed on the day each was sent. R4L2 has not yet been sent; its comparison is with the value listed on 22 Dec 2026. All five listed values are by Ramos.
+`pesplib/<instance>_Timetable.csv` gives a time for each event (4,204 for R2L2, 8,180 for R3L4, 4,932 for R4L1, 5,048 for R4L2, 6,368 for R4L3). PESPlib's verification program (verification.cpp, https://timpasslib.aalto.fi/pesplib.html) reports each feasible with the objective shown; its output is in `pesplib/`. The program reads activity durations, so each timetable was converted to durations, d = L + ((t_j − t_i − L) mod 60), before checking. The R4L3 solution (43,240,650) was improved starting from the listed solution by Ramos (43,245,224). It replaces the 43,243,881 solution of version 1.6; both were sent on 19 Dec 2026, and the earlier one was not listed. The R2L2 solution (38,770,727) has not yet been sent; it replaces the 38,773,694 one in earlier versions, which was sent on 15 Dec 2026 and not listed. The R3L4 solution replaces the 31,552,348 one in earlier versions (sent on 15 Dec 2026; not listed). When the PESPlib page was last read (for R2L2 and R4L2 on 22 Dec 2026, for the others on 19 Dec 2026), none of our sent solutions was yet listed; the comparison is with the value listed on the day each was sent (for R2L2, the value listed on 22 Dec 2026, when the page was last read). All five listed values are by Ramos.
 
 ## Passenger-oriented timetabling: TimPassLib
 
 | Instance | Listed best at comparison | This solution | Sent to TimPassLib |
 |---|---|---|---|
-| Erding_NDP_S021 (1,132 events) | 12,235,118 | 12,235,070 | not yet sent |
+| Erding_NDP_S021 (1,132 events) | 12,235,118 | 12,235,070 | 22 Dec 2026 |
 
-`timpasslib/Erding_NDP_S021_Timetable.csv` gives a time for each of the instance's 1,132 events, in TimPassLib's timetable format (https://timpasslib.aalto.fi/format.html). The objective is the passengers' total travel time, with shortest-path routing and the instance's change penalty of 5. It was checked with two checkers we wrote separately, each of which reproduces the listed 12,235,118 timetable's value exactly; TimPassLib's own verification script was not run. The listed value is by M. Hendriks (18 Oct 2026); the comparison is with the value listed on 22 Dec 2026.
+`timpasslib/Erding_NDP_S021_Timetable.csv` gives a time for each of the instance's 1,132 events, in TimPassLib's timetable format (https://timpasslib.aalto.fi/format.html). The objective is the passengers' total travel time, with shortest-path routing and the instance's change penalty of 5. It was checked with two checkers we wrote separately, each of which reproduces the listed 12,235,118 timetable's value exactly; TimPassLib's own verification script was not run. The listed value is by M. Hendriks (18 Oct 2026); the comparison is with the value listed on 22 Dec 2026, the day it was sent.
 
 ## Withdrawn
 
