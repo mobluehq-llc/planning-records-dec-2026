@@ -1,55 +1,55 @@
 # Planning benchmark solutions, December 2026
 
-Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling, railway timetabling and passenger-oriented timetabling. Each file can be checked with the benchmark's own validator; the TimPassLib solution was checked with our own checkers only (see that section). The results are by Adam Faust, MOBLUEHQ, Inc. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Some were improved starting from solutions in the hhcrsp and UHHC repositories, and the R4L3 solution was improved starting from the PESPlib solution by Ramos listed at the time.
+Solutions below the best published or listed values for public planning benchmarks: home health care routing (two formulations), hospital timetabling, railway timetabling and passenger-oriented timetabling. Each file can be checked with the benchmark's own validator; the TimPassLib solution was checked with our own checkers only (see that section). The results are by Adam Faust, MOBLUEHQ, Inc. Some of these results were found using AL, the automated learning software developed by MOBLUEHQ; others were found using processes developed for AL. Some were improved starting from solutions in the hhcrsp and UHHC repositories, the R4L3 solution was improved starting from the PESPlib solution by Ramos listed at the time, and the Erding_NDP_S021 solution was improved starting from the TimPassLib timetable by M. Hendriks.
 
 ## Home health care routing and scheduling (Mankowska et al. 2014)
 
 36 instances. Cost = (distance + total tardiness + maximum tardiness) / 3, as in the hhcrsp repository (https://github.com/iolab-uniud/hhcrsp). "Best published" is the lowest of three values: the lowest best value in Tables 6 and 7 of Ceschia, Di Gaspero, Rosati and Schaerf, International Transactions in Operational Research 33 (2026) 38-67, https://doi.org/10.1111/itor.13585, which include the authors' own results and those of Mankowska et al. (2014), Lasfargeas et al. (2019) and Kummer et al. (2020, 2024); the best-solutions table in the hhcrsp repository (solutions/mankowska_best.md); and Tables 3 and 4 of Montemanni, Ceschia and Schaerf, EURO Journal on Computational Optimization 13 (2025) 100101, https://doi.org/10.1016/j.ejco.2024.100101, which give one decimal. Their column of repository values repeats the repository's table, rounded; for those we give the repository's fuller value. The "Source" column says which. Instance groups B-G hold 25, 50, 75, 100, 200 and 300 patients.
 
-Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc_mankowska/validator_output/` holds the output of the hhcrsp repository's `validator.py` for each one: the validator accepts each solution and reports the total cost shown.
+Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc_mankowska/validator_output/` holds the output of the hhcrsp repository's `validator.py` for each one: the validator accepts each solution and reports the total cost shown. For the fifteen solutions replaced in version 1.32, the file holds only the validator's summary figures (total cost, total and maximum tardiness and, except for G7, G9 and G10, distance); the other files hold its full output.
 
 | Instance | File | Best published | Source | This solution |
 |---|---|---|---|---|
 | C6 | InstanzCPLEX_HCSRP_50_6 | 813.25 | paper | 811.053 |
 | D4 | InstanzCPLEX_HCSRP_75_4 | 770.60 | paper | 761.581 |
 | D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.722 |
-| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 563.008 |
+| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 562.620 |
 | D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 644.546 |
 | D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.816 |
 | D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.598 |
 | E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.026 |
 | E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 777.035 |
 | E3 | InstanzVNS_HCSRP_100_3 | 757.834 | repository | 749.923 |
-| E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 670.839 |
+| E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 670.133 |
 | E5 | InstanzVNS_HCSRP_100_5 | 707.682 | repository | 702.943 |
 | E6 | InstanzVNS_HCSRP_100_6 | 748.906 | repository | 740.958 |
 | E7 | InstanzVNS_HCSRP_100_7 | 679.048 | repository | 677.385 |
 | E8 | InstanzVNS_HCSRP_100_8 | 707.114 | repository | 704.600 |
 | E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 829.535 |
-| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1221.610 |
-| F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1195.234 |
-| F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1123.270 |
+| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1219.866 |
+| F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1193.920 |
+| F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1121.424 |
 | F4 | InstanzVNS_HCSRP_200_4 | 1027.68 | paper | 1026.561 |
 | F5 | InstanzVNS_HCSRP_200_5 | 1191.46 | repository | 1188.104 |
 | F6 | InstanzVNS_HCSRP_200_6 | 1219.84 | repository | 1214.107 |
 | F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1033.835 |
 | F8 | InstanzVNS_HCSRP_200_8 | 1070.92 | repository | 1054.146 |
 | F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1168.287 |
-| F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1249.709 |
-| G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1635.738 |
-| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1566.261 |
-| G3 | InstanzVNS_HCSRP_300_3 | 1379.68 | repository | 1371.599 |
-| G4 | InstanzVNS_HCSRP_300_4 | 1418.59 | repository | 1399.980 |
-| G5 | InstanzVNS_HCSRP_300_5 | 1540.88 | repository | 1518.618 |
-| G6 | InstanzVNS_HCSRP_300_6 | 1619.5 | repository | 1594.618 |
-| G7 | InstanzVNS_HCSRP_300_7 | 1468.5 | repository | 1458.564 |
+| F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1248.688 |
+| G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1625.005 |
+| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1564.983 |
+| G3 | InstanzVNS_HCSRP_300_3 | 1379.68 | repository | 1368.996 |
+| G4 | InstanzVNS_HCSRP_300_4 | 1418.59 | repository | 1394.908 |
+| G5 | InstanzVNS_HCSRP_300_5 | 1540.88 | repository | 1518.367 |
+| G6 | InstanzVNS_HCSRP_300_6 | 1619.5 | repository | 1594.364 |
+| G7 | InstanzVNS_HCSRP_300_7 | 1468.5 | repository | 1456.389 |
 | G8 | InstanzVNS_HCSRP_300_8 | 1420.91 | repository | 1410.291 |
-| G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1727.121 |
-| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1613.753 |
+| G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1715.357 |
+| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1607.979 |
 
 Correction: versions 1.0 to 1.18 also listed B6 (440.929), D3 (612.869) and D5 (649.714) as below the best published values. That was wrong. Montemanni, Ceschia and Schaerf (2025, available online 5 December 2024) had already reported 440.9, 612.9 and 649.7 for them. Rounded to one decimal, our values are the same. We had not compared with that paper. The three have been removed.
 
-Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with cheaper ones; the values they replace were D8 (645.917), E3 (753.206), E8 (706.174), F5 (1190.778), F6 (1216.531), F7 (1038.735), F8 (1056.390), F9 (1177.866), F10 (1256.937), G1 (1641.246), G2 (1566.528), G3 (1377.235), G4 (1414.057), G5 (1521.714), G6 (1599.960), G7 (1466.542), G8 (1413.209), G9 (1736.828), G10 (1630.903). We sent earlier solutions for E1, E4, F1 and G6 to the hhcrsp maintainers, and the version 1.27 solutions on 23 Dec 2026. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution (563.008) replaces earlier ones (563.428, then 563.332), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1 and F1 solutions (1255.026, 1221.610) replace earlier ones (1255.196, 1224.479). Version 1.29 replaces D8 (645.869) and F8 (1055.700) with cheaper solutions (644.546 and 1054.146); both were sent to the hhcrsp maintainers on 23 Dec 2026. Version 1.30 replaces D10 (1148.653), E2 (777.748), F9 (1169.550) and G10 (1616.010) with cheaper solutions (1148.598, 777.035, 1168.287 and 1613.753); these four have not been sent. Before version 1.27, D8 was 647.733, then 645.917; F7 was 1041.420, then 1038.735; G2 was 1566.994, then 1566.528.
+Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with cheaper ones; the values they replace were D8 (645.917), E3 (753.206), E8 (706.174), F5 (1190.778), F6 (1216.531), F7 (1038.735), F8 (1056.390), F9 (1177.866), F10 (1256.937), G1 (1641.246), G2 (1566.528), G3 (1377.235), G4 (1414.057), G5 (1521.714), G6 (1599.960), G7 (1466.542), G8 (1413.209), G9 (1736.828), G10 (1630.903). We sent earlier solutions for E1, E4, F1 and G6 to the hhcrsp maintainers, and the version 1.27 solutions on 23 Dec 2026. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution of version 1.27 (563.008) replaced earlier ones (563.428, then 563.332), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1 solution (1255.026) replaces an earlier one (1255.196). The F1 solution of version 1.27 (1221.610) replaced an earlier one (1224.479). Version 1.29 replaces D8 (645.869) and F8 (1055.700) with cheaper solutions (644.546 and 1054.146); both were sent to the hhcrsp maintainers on 23 Dec 2026. Version 1.30 replaces D10 (1148.653), E2 (777.748), F9 (1169.550) and G10 (1616.010) with cheaper solutions (1148.598, 777.035, 1168.287 and 1613.753); these four were sent on 23 Dec 2026. Version 1.32 replaces D7 (563.008), E4 (670.839), F1 (1221.610), F2 (1195.234), F3 (1123.270), F10 (1249.709), G1 (1635.738), G2 (1566.261), G3 (1371.599), G4 (1399.980), G5 (1518.618), G6 (1594.618), G7 (1458.564), G9 (1727.121) and G10 (1613.753) with cheaper solutions (the values in the table); these fifteen had not been sent when version 1.32 was released. Before version 1.27, D8 was 647.733, then 645.917; F7 was 1041.420, then 1038.735; G2 was 1566.994, then 1566.528.
 
 ## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
 
@@ -58,21 +58,23 @@ Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with
 | K1 | 77 | 38 | 70 |
 | K2 | 64.5 | 57.5 | 62.5 |
 | K4 | 381 | 84 | 347 |
-| K5 | 191.5 | 63 | 186 |
+| K5 | 191.5 | 63 | 180.5 |
 | K6 | 219 | 82.5 | 206.5 |
+| K7 | 165.5 | 42.5 | 146.5 |
 | K8 | 61.5 | 39 | 46 |
 | K9 | 98 | 40.5 | 95.5 |
 | L1 | 152 | 0 | 115 |
 | L2 | 90 | none | 41.5 |
 | L3 | 121.5 | none | 48 |
-| L4 | 403 | none | 277.5 |
+| L4 | 403 | none | 240 |
 | L5 | 202 | 0 | 153 |
 | L6 | 429 | none | 374.5 |
+| L7 | 183.5 | 0 | 152.5 |
 | L8 | 128.5 | 0 | 101.5 |
 | N1001 (Table 9: N 100 p) | 57 | none | 47 |
-| N2001 (Table 9: N 200 p) | 138 | none | 70.5 |
+| N2001 (Table 9: N 200 p) | 138 | none | 59 |
 
-The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The K2, K5, K8, K9, L2, L3, L4, L8 and N1001 files state their cost components, and the validator reports them consistent with its own; the other files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare. In every case the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 96 / 2 = 48; K4: 694 / 2 = 347; L8: 203 / 2 = 101.5). For L2, L3, L4, L6, N 100 p and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. For L1, L5 and L8, one exact method reports a lower bound of 0 and an upper bound (335.5, 440.5 and 281); the best published values, 152, 202 and 128.5, are from simulated annealing. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K2, K4, K5, K6, K8, K9, L1, L2, L3, L4, L5, L8 and N1001 were not. The L3 solution (48; validator total 96) replaces earlier ones (91, then 52.5), the L2 solution (41.5; validator total 83) replaces earlier ones (86.5, then 85, then 68.5), and the K6 solution (206.5; validator total 413) replaces the earlier one (217.5); the L4 solution (277.5; validator total 555) replaces earlier ones (384.5, then 309), and the L8 solution (101.5; validator total 203) replaces earlier ones (118, then 111). The K8 solution (46; validator total 92) replaces the earlier one (46.5). The K1 solution (70; validator total 140) replaces the earlier one (75), the K4 solution (347; validator total 694) replaces the earlier one (349), the L1 solution (115; validator total 230) replaces earlier ones (119, then 118.5, then 117), and the N2001 solution (70.5; validator total 141) replaces earlier ones (105, then 78, then 76.5).
+The solutions, `uhhc/<instance>.sol.json`, are for the instances as translated in the UHHC repository, https://github.com/iolab-uniud/uhhc. The repository's validator accepts each one; its output is in `uhhc/<instance>_validator_output.txt`. The K2, K7, K8, K9, L2, L3, L4, L8 and N1001 files state their cost components, and the validator reports them consistent with its own; the other files leave `cost_components` empty, so the validator's final step (comparing stated costs) has nothing to compare. In every case the totals are the ones the validator computes. As Appendix A of Ceschia, Da Ros, Di Gaspero, Mancini, Maniezzo, Montemanni, Rosati and Schaerf, International Transactions in Operational Research 34 (2027) 1580-1625, https://doi.org/10.1111/itor.70140, explains, the translated objective is doubled, so the validator's total is divided by 2 for comparison with Table 9 (for example, L3: 96 / 2 = 48; K4: 694 / 2 = 347; L8: 203 / 2 = 101.5). For L2, L3, L4, L6, N 100 p and N 200 p, Table 9 has values from simulated annealing only; neither exact method reports a solution or a lower bound. For L1, L5, L7 and L8, one exact method reports a lower bound of 0 and an upper bound (335.5, 440.5, 291 and 281); the best published values, 152, 202, 183.5 and 128.5, are from simulated annealing. The instances are those of Bazirha, Benmansour and Kadrani, "An efficient two-phase heuristic for the home care routing and scheduling problem", Computers & Industrial Engineering 181 (2023) 109329. The K1, L6 and N2001 solutions were improved starting from solutions in the UHHC repository (CC BY 4.0, by the authors of the 2027 paper). K2, K4, K5, K6, K7, K8, K9, L1, L2, L3, L4, L5, L7, L8 and N1001 were not. The L3 solution (48; validator total 96) replaces earlier ones (91, then 52.5), the L2 solution (41.5; validator total 83) replaces earlier ones (86.5, then 85, then 68.5), and the K6 solution (206.5; validator total 413) replaces the earlier one (217.5); the L4 solution (240; validator total 480) replaces earlier ones (384.5, then 309, then 277.5), and the L8 solution (101.5; validator total 203) replaces earlier ones (118, then 111). The K8 solution (46; validator total 92) replaces the earlier one (46.5). The K1 solution (70; validator total 140) replaces the earlier one (75), the K4 solution (347; validator total 694) replaces the earlier one (349), the L1 solution (115; validator total 230) replaces earlier ones (119, then 118.5, then 117), and the N2001 solution (59; validator total 118) replaces earlier ones (105, then 78, then 76.5, then 70.5). Version 1.32 adds K7 (validator total 293) and L7 (validator total 305), and replaces the K5 solution (186) with a cheaper one (180.5; validator total 361).
 
 The repository's validator does not check every rule of the problem's definition: it does not require a patient's services to share one time window or to be given by different caregivers, and its simultaneous-start check cannot fail. We therefore also checked each solution with our own checker (not included here) against the following rules of the problem definition in Ceschia et al. (2027): every required service is delivered exactly once by a qualified caregiver; all services of a patient fall within one of that patient's time windows; a patient's two services are given by two different caregivers, and simultaneous services start together; travel times are respected and each visit lasts exactly its service duration; and every caregiver returns to the depot within the shift.
 
@@ -105,7 +107,7 @@ The instances are `instances/validation/<instance>.json` in the UHHC repository;
 | i10 | 20,420 | 20,415 |
 | i15 | 12,171 | 12,166 |
 
-Both pass the official IHTP_Validator with no violations; its output is in `ihtp/`. The listed i10 value of 20,420 is our own earlier submission (14 Dec 2026); the listed i15 value is by Sangyeon Wang (12 Dec 2026). Both were sent to the official board, https://ihtc2024.github.io/ihtp/index.html, on 15 Dec 2026.
+Both pass the official IHTP_Validator with no violations; its output is in `ihtp/`. The i10 value of 20,420 listed then was our own earlier submission (14 Dec 2026); the i15 value listed then was by Sangyeon Wang (12 Dec 2026). Both were sent to the official board, https://ihtc2024.github.io/ihtp/index.html, on 15 Dec 2026. On 24 Dec 2026 the board listed lower values: 20,400 for i10 and 12,066 for i15. Those solutions are not in this record.
 
 ## Railway timetabling: PESPlib
 
@@ -123,9 +125,9 @@ Both pass the official IHTP_Validator with no violations; its output is in `ihtp
 
 | Instance | Listed best at comparison | This solution | Sent to TimPassLib |
 |---|---|---|---|
-| Erding_NDP_S021 (1,132 events) | 12,235,118 | 12,235,070 | 22 Dec 2026 |
+| Erding_NDP_S021 (1,132 events) | 12,235,118 | 12,235,019 | 24 Dec 2026 |
 
-`timpasslib/Erding_NDP_S021_Timetable.csv` gives a time for each of the instance's 1,132 events, in TimPassLib's timetable format (https://timpasslib.aalto.fi/format.html). The objective is the passengers' total travel time, with shortest-path routing and the instance's change penalty of 5. It was checked with two checkers we wrote separately, each of which reproduces the listed 12,235,118 timetable's value exactly; TimPassLib's own verification script was not run. The listed value is by M. Hendriks (18 Oct 2026); the comparison is with the value listed on 22 Dec 2026, the day it was sent.
+`timpasslib/Erding_NDP_S021_Timetable.csv` gives a time for each of the instance's 1,132 events, in TimPassLib's timetable format (https://timpasslib.aalto.fi/format.html). The objective is the passengers' total travel time, with shortest-path routing and the instance's change penalty of 5. It was checked with two checkers we wrote separately, each of which reproduces the listed 12,235,118 timetable's value exactly; TimPassLib's own verification script was not run. The listed value is by M. Hendriks (18 Oct 2026); the comparison is with the value listed on 22 Dec 2026. This solution replaces our 12,235,070 one, which was sent that day, and was improved starting from the timetable by M. Hendriks.
 
 ## Withdrawn
 
