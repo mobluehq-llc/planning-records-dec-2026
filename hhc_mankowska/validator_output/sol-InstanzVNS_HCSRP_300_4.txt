@@ -1,1 +1,1 @@
-{"distance_traveled": 4167.017000000003, "max_tardiness": 1.296999999999997, "total_tardiness": 4.062999999999917, "total_cost": 1390.7923333333342}
+{"distance_traveled": 4146.060000000004, "max_tardiness": 1.296999999999997, "total_tardiness": 4.673999999999907, "total_cost": 1384.0103333333348}
