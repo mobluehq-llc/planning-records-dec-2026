@@ -1,5 +1,6 @@
-{}
+instance sha256 7fc3429221423f37babd134c96b108f19bc2d543c3ac95af008c6b4862090401  i-316.json
 Solution correcly validated
+CHECK_VALIDITY_RETURNED_NO_EXCEPTION
 About to summurize the solution information
 *** TRAVELLED DISTANCES ***
 Distances of caregiver c1 are: [9, 3, 15, 11, 23, 11, 0, 7, 18, 7, 17, 4, 10, 19, 26, 13] (total: 193)
@@ -121,4 +122,5 @@ qualifications....................    0 ..... (0 x 0)
 missed_lunch_breaks...............    0 ..... (60 x 0)
 Total............................. 9871 ..... (-)
 About to check the costs of your solution:
-COSTS {"non_visited_optional_patients": "0  (140 x 0)", "total_tardiness": "48  (4 x 12)", "max_tardiness": "27  (3 x 9)", "traveled_distance": "2472  (3 x 824)", "total_extra_time": "0  (6 x 0)", "max_idle_time": "7208  (17 x 424)", "total_waiting_time": "12  (2 x 6)", "max_waiting_time": "0  (0 x (3,))", "workload_balance": "0  (0 x 653)", "total_working_time": "0  (0 x 2354)", "incompatible_caregiver": "0  (0 x 0)", "preferred_caregiver": "104  (13 x 8)", "qualifications": "0  (0 x 0)", "missed_lunch_breaks": "0  (60 x 0)", "Total": "9871 (-)"}
+RETURNED_COSTS {'non_visited_optional_patients': '0  (140 x 0)', 'total_tardiness': '48  (4 x 12)', 'max_tardiness': '27  (3 x 9)', 'traveled_distance': '2472  (3 x 824)', 'total_extra_time': '0  (6 x 0)', 'max_idle_time': '7208  (17 x 424)', 'total_waiting_time': '12  (2 x 6)', 'max_waiting_time': '0  (0 x (3,))', 'workload_balance': '0  (0 x 653)', 'total_working_time': '0  (0 x 2354)', 'incompatible_caregiver': '0  (0 x 0)', 'preferred_caregiver': '104  (13 x 8)', 'qualifications': '0  (0 x 0)', 'missed_lunch_breaks': '0  (60 x 0)', 'Total': '9871 (-)'}
+Separate lunch check (ours): lunches 5 right before the next visit, travel fits 0 uncharged wait after a first-thing lunch 0

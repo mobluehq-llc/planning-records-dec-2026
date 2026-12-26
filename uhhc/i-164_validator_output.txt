@@ -1,4 +1,4 @@
-{}
+instance sha256 7f56b567f71dd9b973345a186bbe22a1580b64c8440519e7f72ed5c16f5ebe1e  i-164.json
 Solution correcly validated
 CHECK_VALIDITY_RETURNED_NO_EXCEPTION
 About to summurize the solution information
@@ -457,3 +457,4 @@ missed_lunch_breaks...............     0 ..... (70 x 0)
 Total............................. 52069 ..... (-)
 About to check the costs of your solution:
 RETURNED_COSTS {'non_visited_optional_patients': '0  (200 x 0)', 'total_tardiness': '210  (5 x 42)', 'max_tardiness': '39  (3 x 13)', 'traveled_distance': '37314  (9 x 4146)', 'total_extra_time': '64  (8 x 8)', 'max_idle_time': '13858  (82 x 169)', 'total_waiting_time': '360  (6 x 60)', 'max_waiting_time': '0  (0 x (18,))', 'workload_balance': '0  (0 x 551)', 'total_working_time': '0  (0 x 11376)', 'incompatible_caregiver': '0  (0 x 0)', 'preferred_caregiver': '224  (14 x 16)', 'qualifications': '0  (0 x 0)', 'missed_lunch_breaks': '0  (70 x 0)', 'Total': '52069 (-)'}
+Separate lunch check (ours): lunches 27 right before the next visit, travel fits 2 uncharged wait after a first-thing lunch 0
