@@ -429,40 +429,34 @@
    "caregiver_id": "c9",
    "locations": [
     {
-     "patient": "p21",
-     "service": "s1",
-     "arrival_time": 95,
-     "departure_time": 110
-    },
-    {
      "patient": "p3",
      "service": "s0",
-     "arrival_time": 116,
-     "departure_time": 131
+     "arrival_time": 100,
+     "departure_time": 115
+    },
+    {
+     "patient": "p21",
+     "service": "s1",
+     "arrival_time": 121,
+     "departure_time": 136
+    },
+    {
+     "patient": "p58",
+     "service": "s1",
+     "arrival_time": 147,
+     "departure_time": 162
     },
     {
      "patient": "p30",
      "service": "s0",
-     "arrival_time": 149,
-     "departure_time": 209
+     "arrival_time": 166,
+     "departure_time": 226
     },
     {
-     "patient": "p44",
+     "patient": "p64",
      "service": "s2",
-     "arrival_time": 215,
-     "departure_time": 230
-    },
-    {
-     "patient": "p22",
-     "service": "s2",
-     "arrival_time": 246,
-     "departure_time": 276
-    },
-    {
-     "patient": "p33",
-     "service": "s1",
-     "arrival_time": 288,
-     "departure_time": 303
+     "arrival_time": 238,
+     "departure_time": 298
     },
     {
      "patient": "p26",
@@ -535,16 +529,22 @@
      "departure_time": 168
     },
     {
-     "patient": "p58",
-     "service": "s1",
-     "arrival_time": 173,
-     "departure_time": 188
+     "patient": "p44",
+     "service": "s2",
+     "arrival_time": 178,
+     "departure_time": 193
     },
     {
-     "patient": "p64",
+     "patient": "p22",
      "service": "s2",
-     "arrival_time": 201,
-     "departure_time": 261
+     "arrival_time": 209,
+     "departure_time": 239
+    },
+    {
+     "patient": "p33",
+     "service": "s1",
+     "arrival_time": 251,
+     "departure_time": 266
     }
    ]
   },
@@ -648,15 +648,15 @@
     },
     {
      "patient": "p36",
-     "service": "lunch_break",
+     "service": "s6",
      "arrival_time": 288,
-     "departure_time": 318
+     "departure_time": 303
     },
     {
-     "patient": "p36",
-     "service": "s6",
-     "arrival_time": 318,
-     "departure_time": 333
+     "patient": "p46",
+     "service": "lunch_break",
+     "arrival_time": 314,
+     "departure_time": 344
     },
     {
      "patient": "p46",

@@ -1,19 +1,18 @@
-instance sha256 3ae003de6e80ba738646cb79ad1e865884ef8fa14136d44d6f73b4266f72b201  i-083.json
 Solution correcly validated
 CHECK_VALIDITY_RETURNED_NO_EXCEPTION
 About to summurize the solution information
 *** TRAVELLED DISTANCES ***
 Distances of caregiver c1 are: [20, 15, 24, 2, 17, 0, 9, 4, 19, 5, 7, 4, 6, 7, 5] (total: 144)
-Distances of caregiver c2 are: [26, 26, 0, 40, 25, 67, 50] (total: 234)
-Distances of caregiver c3 are: [12, 3, 42, 0, 67, 17, 49] (total: 190)
-Distances of caregiver c4 are: [11, 33, 29, 0, 32, 34, 13, 20, 22] (total: 194)
+Distances of caregiver c2 are: [14, 23, 3, 40, 0, 25, 67, 50] (total: 222)
+Distances of caregiver c3 are: [5, 9, 5, 37, 63, 0, 17, 46] (total: 182)
+Distances of caregiver c4 are: [16, 42, 39, 0, 35, 33, 36, 13, 32, 17] (total: 263)
 Distances of caregiver c5 are: [9, 3, 9, 10, 24, 10, 28, 25, 11, 35, 21, 4, 8, 11, 17] (total: 225)
 Distances of caregiver c6 are: [9, 61, 56, 50, 0, 46, 9] (total: 231)
 Distances of caregiver c7 are: [6, 8, 21, 23, 15, 12, 0, 22, 19, 11, 20, 33, 52] (total: 242)
 Distances of caregiver c8 are: [5, 64, 32, 21, 14, 0, 6, 8, 3, 9, 10, 17, 5, 17, 46] (total: 257)
-Distances of caregiver c9 are: [5, 5, 13, 3, 21, 18, 39, 0, 48, 11, 17] (total: 180)
-Distances of caregiver c10 are: [16, 22, 22, 60, 46, 0, 44, 44] (total: 254)
-Distances of caregiver c11 are: [4, 4, 29, 14, 0, 17, 16, 16, 5, 28, 12, 21] (total: 166)
+Distances of caregiver c9 are: [12, 21, 20, 13, 13, 0, 34, 37, 21] (total: 171)
+Distances of caregiver c10 are: [46, 56, 0, 45, 15, 39, 40] (total: 241)
+Distances of caregiver c11 are: [4, 4, 19, 17, 14, 0, 22, 18, 5, 28, 26, 18] (total: 175)
 *** TARDINESS ***
 Patient p48 visited by c1 is tardy (14)
 Patient p44 visited by c5 is tardy (5)
@@ -34,29 +33,32 @@ Patient p3 visited by c7 is tardy (3)
 (Not counting as waiting time) Caregiver c1 is at patient p61 (arrival: 506, start: 506, end: 536)
 (Not counting as waiting time) Caregiver c1 is at patient p18 (arrival: 542, start: 542, end: 552)
 (Not counting as waiting time) Caregiver c1 is at patient p48 (arrival: 559, start: 559, end: 599)
-(Not counting as waiting time) Caregiver c2 is at patient p46 (arrival: 120, start: 120, end: 170)
-(Not counting as waiting time) Caregiver c2 is having lunch at patient p31 (arrival: 196, start: 196, end: 226)
-(Not counting as waiting time) Caregiver c2 is at patient p31 (arrival: 196, start: 196, end: 226)
-(Not counting as waiting time) Caregiver c2 is at patient p31 (arrival: 226, start: 226, end: 246)
+(Not counting as waiting time) Caregiver c2 is at patient p31 (arrival: 100, start: 100, end: 120)
+(Not counting as waiting time) Caregiver c2 is at patient p69 (arrival: 143, start: 143, end: 163)
+(Not counting as waiting time) Caregiver c2 is at patient p46 (arrival: 166, start: 166, end: 216)
+(Not counting as waiting time) Caregiver c2 is having lunch at patient p34 (arrival: 256, start: 256, end: 286)
+(Not counting as waiting time) Caregiver c2 is at patient p34 (arrival: 256, start: 256, end: 286)
 (Not counting as waiting time) Caregiver c2 is at patient p34 (arrival: 286, start: 286, end: 326)
 (Not counting as waiting time) Caregiver c2 is at patient p68 (arrival: 351, start: 351, end: 401)
 Caregiver c2 is waiting 4 time units at patient p12 (arrival: 468, start: 472, end: 492)
-(Not counting as waiting time) Caregiver c3 is at patient p27 (arrival: 77, start: 77, end: 137)
-(Not counting as waiting time) Caregiver c3 is at patient p58 (arrival: 140, start: 140, end: 190)
-(Not counting as waiting time) Caregiver c3 is having lunch at patient p25 (arrival: 232, start: 232, end: 262)
-(Not counting as waiting time) Caregiver c3 is at patient p25 (arrival: 232, start: 232, end: 262)
-(Not counting as waiting time) Caregiver c3 is at patient p25 (arrival: 262, start: 262, end: 312)
-(Not counting as waiting time) Caregiver c3 is at patient p42 (arrival: 379, start: 379, end: 429)
-(Not counting as waiting time) Caregiver c3 is at patient p28 (arrival: 446, start: 446, end: 466)
-(Not counting as waiting time) Caregiver c4 is at patient p51 (arrival: 139, start: 139, end: 149)
-(Not counting as waiting time) Caregiver c4 is at patient p56 (arrival: 182, start: 182, end: 212)
-(Not counting as waiting time) Caregiver c4 is having lunch at patient p52 (arrival: 241, start: 241, end: 271)
-(Not counting as waiting time) Caregiver c4 is at patient p52 (arrival: 241, start: 241, end: 271)
-(Not counting as waiting time) Caregiver c4 is at patient p52 (arrival: 271, start: 271, end: 291)
-(Not counting as waiting time) Caregiver c4 is at patient p13 (arrival: 323, start: 323, end: 383)
-(Not counting as waiting time) Caregiver c4 is at patient p16 (arrival: 417, start: 417, end: 447)
-(Not counting as waiting time) Caregiver c4 is at patient p32 (arrival: 460, start: 460, end: 520)
-(Not counting as waiting time) Caregiver c4 is at patient p11 (arrival: 540, start: 540, end: 550)
+(Not counting as waiting time) Caregiver c3 is at patient p22 (arrival: 8, start: 8, end: 28)
+(Not counting as waiting time) Caregiver c3 is at patient p58 (arrival: 37, start: 37, end: 87)
+(Not counting as waiting time) Caregiver c3 is at patient p59 (arrival: 92, start: 92, end: 142)
+(Not counting as waiting time) Caregiver c3 is at patient p25 (arrival: 179, start: 179, end: 229)
+(Not counting as waiting time) Caregiver c3 is having lunch at patient p28 (arrival: 292, start: 292, end: 322)
+(Not counting as waiting time) Caregiver c3 is at patient p28 (arrival: 292, start: 292, end: 322)
+(Not counting as waiting time) Caregiver c3 is at patient p28 (arrival: 322, start: 322, end: 342)
+(Not counting as waiting time) Caregiver c3 is at patient p42 (arrival: 359, start: 359, end: 409)
+(Not counting as waiting time) Caregiver c4 is at patient p14 (arrival: 66, start: 66, end: 86)
+(Not counting as waiting time) Caregiver c4 is at patient p56 (arrival: 128, start: 128, end: 158)
+(Not counting as waiting time) Caregiver c4 is having lunch at patient p47 (arrival: 197, start: 197, end: 227)
+(Not counting as waiting time) Caregiver c4 is at patient p47 (arrival: 197, start: 197, end: 227)
+(Not counting as waiting time) Caregiver c4 is at patient p47 (arrival: 227, start: 227, end: 247)
+(Not counting as waiting time) Caregiver c4 is at patient p51 (arrival: 282, start: 282, end: 292)
+(Not counting as waiting time) Caregiver c4 is at patient p4 (arrival: 325, start: 325, end: 345)
+(Not counting as waiting time) Caregiver c4 is at patient p11 (arrival: 381, start: 381, end: 391)
+(Not counting as waiting time) Caregiver c4 is at patient p52 (arrival: 404, start: 404, end: 424)
+(Not counting as waiting time) Caregiver c4 is at patient p65 (arrival: 456, start: 456, end: 486)
 (Not counting as waiting time) Caregiver c5 is at patient p55 (arrival: 11, start: 11, end: 31)
 (Not counting as waiting time) Caregiver c5 is at patient p58 (arrival: 34, start: 34, end: 54)
 (Not counting as waiting time) Caregiver c5 is at patient p35 (arrival: 63, start: 63, end: 123)
@@ -91,8 +93,8 @@ Caregiver c2 is waiting 4 time units at patient p12 (arrival: 468, start: 472, e
 (Not counting as waiting time) Caregiver c7 is at patient p29 (arrival: 430, start: 430, end: 440)
 (Not counting as waiting time) Caregiver c7 is at patient p32 (arrival: 460, start: 460, end: 520)
 (Not counting as waiting time) Caregiver c7 is at patient p3 (arrival: 553, start: 553, end: 573)
-(Not counting as waiting time) Caregiver c8 is at patient p22 (arrival: 6, start: 6, end: 26)
-Caregiver c8 is waiting 2 time units at patient p21 (arrival: 90, start: 92, end: 132)
+(Not counting as waiting time) Caregiver c8 is at patient p22 (arrival: 8, start: 8, end: 28)
+(Not counting as waiting time) Caregiver c8 is at patient p21 (arrival: 92, start: 92, end: 132)
 (Not counting as waiting time) Caregiver c8 is at patient p26 (arrival: 164, start: 164, end: 194)
 (Not counting as waiting time) Caregiver c8 is at patient p0 (arrival: 215, start: 215, end: 265)
 (Not counting as waiting time) Caregiver c8 is having lunch at patient p8 (arrival: 279, start: 279, end: 309)
@@ -106,37 +108,34 @@ Caregiver c8 is waiting 2 time units at patient p21 (arrival: 90, start: 92, end
 (Not counting as waiting time) Caregiver c8 is at patient p12 (arrival: 472, start: 472, end: 492)
 (Not counting as waiting time) Caregiver c8 is at patient p28 (arrival: 497, start: 497, end: 517)
 (Not counting as waiting time) Caregiver c8 is at patient p42 (arrival: 534, start: 534, end: 554)
-(Not counting as waiting time) Caregiver c9 is at patient p22 (arrival: 6, start: 6, end: 26)
-(Not counting as waiting time) Caregiver c9 is at patient p2 (arrival: 31, start: 31, end: 81)
-(Not counting as waiting time) Caregiver c9 is at patient p43 (arrival: 94, start: 94, end: 114)
-(Not counting as waiting time) Caregiver c9 is at patient p54 (arrival: 117, start: 117, end: 137)
+(Not counting as waiting time) Caregiver c9 is at patient p27 (arrival: 77, start: 77, end: 137)
 (Not counting as waiting time) Caregiver c9 is at patient p20 (arrival: 158, start: 158, end: 178)
-(Not counting as waiting time) Caregiver c9 is at patient p59 (arrival: 196, start: 196, end: 246)
-(Not counting as waiting time) Caregiver c9 is having lunch at patient p4 (arrival: 285, start: 285, end: 315)
-(Not counting as waiting time) Caregiver c9 is at patient p4 (arrival: 285, start: 285, end: 315)
-(Not counting as waiting time) Caregiver c9 is at patient p4 (arrival: 315, start: 315, end: 335)
-(Not counting as waiting time) Caregiver c9 is at patient p60 (arrival: 383, start: 383, end: 393)
-(Not counting as waiting time) Caregiver c9 is at patient p65 (arrival: 404, start: 404, end: 434)
-(Not counting as waiting time) Caregiver c10 is at patient p14 (arrival: 23, start: 23, end: 43)
-(Not counting as waiting time) Caregiver c10 is at patient p69 (arrival: 65, start: 65, end: 85)
-(Not counting as waiting time) Caregiver c10 is at patient p36 (arrival: 107, start: 107, end: 167)
-(Not counting as waiting time) Caregiver c10 is at patient p47 (arrival: 227, start: 227, end: 247)
-(Not counting as waiting time) Caregiver c10 is having lunch at patient p9 (arrival: 293, start: 293, end: 323)
-(Not counting as waiting time) Caregiver c10 is at patient p9 (arrival: 293, start: 293, end: 323)
-(Not counting as waiting time) Caregiver c10 is at patient p9 (arrival: 323, start: 323, end: 343)
-(Not counting as waiting time) Caregiver c10 is at patient p45 (arrival: 387, start: 387, end: 407)
-(Not counting as waiting time) Caregiver c11 is at patient p17 (arrival: 152, start: 152, end: 162)
-(Not counting as waiting time) Caregiver c11 is at patient p15 (arrival: 166, start: 166, end: 186)
+(Not counting as waiting time) Caregiver c9 is at patient p2 (arrival: 198, start: 198, end: 248)
+(Not counting as waiting time) Caregiver c9 is at patient p43 (arrival: 261, start: 261, end: 281)
+(Not counting as waiting time) Caregiver c9 is having lunch at patient p13 (arrival: 294, start: 294, end: 324)
+(Not counting as waiting time) Caregiver c9 is at patient p13 (arrival: 294, start: 294, end: 324)
+(Not counting as waiting time) Caregiver c9 is at patient p13 (arrival: 324, start: 324, end: 384)
+(Not counting as waiting time) Caregiver c9 is at patient p16 (arrival: 418, start: 418, end: 448)
+(Not counting as waiting time) Caregiver c9 is at patient p60 (arrival: 485, start: 485, end: 495)
+(Not counting as waiting time) Caregiver c10 is at patient p36 (arrival: 155, start: 155, end: 215)
+(Not counting as waiting time) Caregiver c10 is having lunch at patient p45 (arrival: 271, start: 271, end: 301)
+(Not counting as waiting time) Caregiver c10 is at patient p45 (arrival: 271, start: 271, end: 301)
+(Not counting as waiting time) Caregiver c10 is at patient p45 (arrival: 301, start: 301, end: 321)
+(Not counting as waiting time) Caregiver c10 is at patient p9 (arrival: 366, start: 366, end: 386)
+(Not counting as waiting time) Caregiver c10 is at patient p6 (arrival: 401, start: 401, end: 421)
+(Not counting as waiting time) Caregiver c10 is at patient p32 (arrival: 460, start: 460, end: 520)
+(Not counting as waiting time) Caregiver c11 is at patient p17 (arrival: 125, start: 125, end: 135)
+(Not counting as waiting time) Caregiver c11 is at patient p15 (arrival: 139, start: 139, end: 159)
+(Not counting as waiting time) Caregiver c11 is at patient p54 (arrival: 178, start: 178, end: 198)
 (Not counting as waiting time) Caregiver c11 is at patient p0 (arrival: 215, start: 215, end: 265)
 (Not counting as waiting time) Caregiver c11 is having lunch at patient p8 (arrival: 279, start: 279, end: 309)
 (Not counting as waiting time) Caregiver c11 is at patient p8 (arrival: 279, start: 279, end: 309)
 (Not counting as waiting time) Caregiver c11 is at patient p8 (arrival: 309, start: 309, end: 329)
-Caregiver c11 is waiting 2 time units at patient p6 (arrival: 346, start: 348, end: 368)
-(Not counting as waiting time) Caregiver c11 is at patient p19 (arrival: 384, start: 384, end: 394)
-(Not counting as waiting time) Caregiver c11 is at patient p66 (arrival: 410, start: 410, end: 440)
+(Not counting as waiting time) Caregiver c11 is at patient p41 (arrival: 351, start: 351, end: 391)
+Caregiver c11 is waiting 1 time units at patient p66 (arrival: 409, start: 410, end: 440)
 (Not counting as waiting time) Caregiver c11 is at patient p33 (arrival: 445, start: 445, end: 475)
 (Not counting as waiting time) Caregiver c11 is at patient p67 (arrival: 503, start: 503, end: 523)
-(Not counting as waiting time) Caregiver c11 is at patient p41 (arrival: 535, start: 535, end: 575)
+(Not counting as waiting time) Caregiver c11 is at patient p19 (arrival: 549, start: 549, end: 559)
 *** EXTRA TIME ***
 Caregiver c1 is working extra time (4)
 Caregiver c5 is working extra time (7)
@@ -144,40 +143,40 @@ Caregiver c7 is working extra time (25)
 *** INCOMPATIBILITIES ***
 *** IDLE TIMES ***
 Caregiver c1 has an idle time of 0.
-Caregiver c2 has an idle time of 156, which corresponds to the maximum.
-Caregiver c3 has an idle time of 150.
-Caregiver c4 has an idle time of 156, which corresponds to the maximum.
+Caregiver c2 has an idle time of 148.
+Caregiver c3 has an idle time of 148.
+Caregiver c4 has an idle time of 147.
 Caregiver c5 has an idle time of 2.
-Caregiver c6 has an idle time of 149.
+Caregiver c6 has an idle time of 149, which corresponds to the maximum.
 Caregiver c7 has an idle time of 13.
 Caregiver c8 has an idle time of 3.
-Caregiver c9 has an idle time of 150.
-Caregiver c10 has an idle time of 156, which corresponds to the maximum.
-Caregiver c11 has an idle time of 154.
+Caregiver c9 has an idle time of 149, which corresponds to the maximum.
+Caregiver c10 has an idle time of 149, which corresponds to the maximum.
+Caregiver c11 has an idle time of 145.
 *** SERVICE TIMES ***
 Caregiver c1 is at service for the following times: 430
-Caregiver c2 is at service for the following times: 180
-Caregiver c3 is at service for the following times: 230
-Caregiver c4 is at service for the following times: 220
+Caregiver c2 is at service for the following times: 200
+Caregiver c3 is at service for the following times: 240
+Caregiver c4 is at service for the following times: 160
 Caregiver c5 is at service for the following times: 380
 Caregiver c6 is at service for the following times: 190
 Caregiver c7 is at service for the following times: 340
 Caregiver c8 is at service for the following times: 310
-Caregiver c9 is at service for the following times: 240
-Caregiver c10 is at service for the following times: 160
+Caregiver c9 is at service for the following times: 250
+Caregiver c10 is at service for the following times: 180
 Caregiver c11 is at service for the following times: 250
 *** WORKLOAD ***
 Caregiver c1 has a workload of : 574
-Caregiver c2 has a workload of : 414
-Caregiver c3 has a workload of : 420
-Caregiver c4 has a workload of : 414
+Caregiver c2 has a workload of : 422
+Caregiver c3 has a workload of : 422
+Caregiver c4 has a workload of : 423
 Caregiver c5 has a workload of : 605
 Caregiver c6 has a workload of : 421
 Caregiver c7 has a workload of : 582
 Caregiver c8 has a workload of : 567
-Caregiver c9 has a workload of : 420
-Caregiver c10 has a workload of : 414
-Caregiver c11 has a workload of : 416
+Caregiver c9 has a workload of : 421
+Caregiver c10 has a workload of : 421
+Caregiver c11 has a workload of : 425
 *** QUALIFICATIONS ***
 *** PREFERENCES ***
 Patient p52 is served by a caregiver who is not one of their preferred (c1)
@@ -186,12 +185,10 @@ Patient p33 is served by a caregiver who is not one of their preferred (c1)
 Patient p46 is served by a caregiver who is not one of their preferred (c2)
 Patient p68 is served by a caregiver who is not one of their preferred (c2)
 Patient p12 is served by a caregiver who is not one of their preferred (c2)
-Patient p27 is served by a caregiver who is not one of their preferred (c3)
+Patient p22 is served by a caregiver who is not one of their preferred (c3)
 Patient p58 is served by a caregiver who is not one of their preferred (c3)
 Patient p25 is served by a caregiver who is not one of their preferred (c3)
 Patient p42 is served by a caregiver who is not one of their preferred (c3)
-Patient p13 is served by a caregiver who is not one of their preferred (c4)
-Patient p32 is served by a caregiver who is not one of their preferred (c4)
 Patient p55 is served by a caregiver who is not one of their preferred (c5)
 Patient p58 is served by a caregiver who is not one of their preferred (c5)
 Patient p35 is served by a caregiver who is not one of their preferred (c5)
@@ -212,6 +209,8 @@ Patient p0 is served by a caregiver who is not one of their preferred (c8)
 Patient p9 is served by a caregiver who is not one of their preferred (c8)
 Patient p42 is served by a caregiver who is not one of their preferred (c8)
 Patient p20 is served by a caregiver who is not one of their preferred (c9)
+Patient p13 is served by a caregiver who is not one of their preferred (c9)
+Patient p32 is served by a caregiver who is not one of their preferred (c10)
 Patient p15 is served by a caregiver who is not one of their preferred (c11)
 Patient p0 is served by a caregiver who is not one of their preferred (c11)
 Patient p41 is served by a caregiver who is not one of their preferred (c11)
@@ -222,18 +221,17 @@ Cost computed by validator are:
 non_visited_optional_patients.....     0 ..... (200 x 0)
 total_tardiness...................    66 ..... (3 x 22)
 max_tardiness.....................    56 ..... (4 x 14)
-traveled_distance.................  4634 ..... (2 x 2317)
+traveled_distance.................  4706 ..... (2 x 2353)
 total_extra_time..................    36 ..... (1 x 36)
-max_idle_time.....................  5460 ..... (35 x 156)
-total_waiting_time................    64 ..... (8 x 8)
+max_idle_time.....................  5215 ..... (35 x 149)
+total_waiting_time................    40 ..... (8 x 5)
 max_waiting_time..................     0 ..... (0 x (4,))
-workload_balance..................     0 ..... (0 x 840)
-total_working_time................     0 ..... (0 x 5247)
+workload_balance..................     0 ..... (0 x 820)
+total_working_time................     0 ..... (0 x 5283)
 incompatible_caregiver............     0 ..... (0 x 0)
 preferred_caregiver...............   420 ..... (12 x 35)
 qualifications....................     0 ..... (0 x 0)
 missed_lunch_breaks...............    70 ..... (70 x 1)
-Total............................. 10806 ..... (-)
+Total............................. 10609 ..... (-)
 About to check the costs of your solution:
-RETURNED_COSTS {'non_visited_optional_patients': '0  (200 x 0)', 'total_tardiness': '66  (3 x 22)', 'max_tardiness': '56  (4 x 14)', 'traveled_distance': '4634  (2 x 2317)', 'total_extra_time': '36  (1 x 36)', 'max_idle_time': '5460  (35 x 156)', 'total_waiting_time': '64  (8 x 8)', 'max_waiting_time': '0  (0 x (4,))', 'workload_balance': '0  (0 x 840)', 'total_working_time': '0  (0 x 5247)', 'incompatible_caregiver': '0  (0 x 0)', 'preferred_caregiver': '420  (12 x 35)', 'qualifications': '0  (0 x 0)', 'missed_lunch_breaks': '70  (70 x 1)', 'Total': '10806 (-)'}
-Separate lunch check (ours): lunches 10 right before the next visit, travel fits 10 uncharged wait after a first-thing lunch 0
+RETURNED_COSTS {'non_visited_optional_patients': '0  (200 x 0)', 'total_tardiness': '66  (3 x 22)', 'max_tardiness': '56  (4 x 14)', 'traveled_distance': '4706  (2 x 2353)', 'total_extra_time': '36  (1 x 36)', 'max_idle_time': '5215  (35 x 149)', 'total_waiting_time': '40  (8 x 5)', 'max_waiting_time': '0  (0 x (4,))', 'workload_balance': '0  (0 x 820)', 'total_working_time': '0  (0 x 5283)', 'incompatible_caregiver': '0  (0 x 0)', 'preferred_caregiver': '420  (12 x 35)', 'qualifications': '0  (0 x 0)', 'missed_lunch_breaks': '70  (70 x 1)', 'Total': '10609 (-)'}
