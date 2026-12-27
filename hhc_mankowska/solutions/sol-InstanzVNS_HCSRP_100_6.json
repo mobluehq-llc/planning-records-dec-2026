@@ -42,8 +42,8 @@
     {
      "patient_id": "p96",
      "service_id": "s1",
-     "arrival_time": 453.236,
-     "departure_time": 472.236
+     "arrival_time": 447.0,
+     "departure_time": 466.0
     }
    ]
   },
@@ -57,8 +57,8 @@
     {
      "patient_id": "p5",
      "service_id": "s2",
-     "arrival_time": 38.17,
-     "departure_time": 57.17
+     "arrival_time": 18.248,
+     "departure_time": 37.248000000000005
     },
     {
      "patient_id": "p36",
@@ -87,8 +87,8 @@
     {
      "patient_id": "p99",
      "service_id": "s1",
-     "arrival_time": 314.0,
-     "departure_time": 333.0
+     "arrival_time": 322.296,
+     "departure_time": 341.296
     },
     {
      "patient_id": "p98",
@@ -102,70 +102,70 @@
    "caregiver_id": "c4",
    "locations": [
     {
-     "patient_id": "p67",
-     "service_id": "s3",
-     "arrival_time": 44.0,
-     "departure_time": 63.0
-    },
-    {
      "patient_id": "p88",
      "service_id": "s3",
-     "arrival_time": 70.071,
-     "departure_time": 89.071
+     "arrival_time": 39.294,
+     "departure_time": 58.294
+    },
+    {
+     "patient_id": "p67",
+     "service_id": "s3",
+     "arrival_time": 65.365,
+     "departure_time": 84.365
     },
     {
      "patient_id": "p95",
      "service_id": "s3",
-     "arrival_time": 109.463,
-     "departure_time": 128.463
+     "arrival_time": 109.0,
+     "departure_time": 128.0
     },
     {
      "patient_id": "p51",
      "service_id": "s3",
-     "arrival_time": 152.0,
-     "departure_time": 171.0
+     "arrival_time": 151.537,
+     "departure_time": 170.537
     },
     {
      "patient_id": "p20",
      "service_id": "s3",
-     "arrival_time": 180.22,
-     "departure_time": 199.22
+     "arrival_time": 179.757,
+     "departure_time": 198.757
     },
     {
      "patient_id": "p97",
      "service_id": "s2",
-     "arrival_time": 216.211,
-     "departure_time": 235.211
+     "arrival_time": 210.757,
+     "departure_time": 229.757
     },
     {
      "patient_id": "p19",
      "service_id": "s2",
-     "arrival_time": 330.403,
-     "departure_time": 349.403
+     "arrival_time": 271.0,
+     "departure_time": 290.0
     },
     {
      "patient_id": "p53",
      "service_id": "s2",
-     "arrival_time": 412.714,
-     "departure_time": 431.714
+     "arrival_time": 317.731,
+     "departure_time": 336.731
     },
     {
      "patient_id": "p24",
      "service_id": "s2",
-     "arrival_time": 476.086,
-     "departure_time": 495.086
+     "arrival_time": 379.0,
+     "departure_time": 398.0
     },
     {
      "patient_id": "p12",
      "service_id": "s3",
-     "arrival_time": 505.716,
-     "departure_time": 524.716
+     "arrival_time": 428.0,
+     "departure_time": 447.0
     },
     {
      "patient_id": "p58",
      "service_id": "s2",
-     "arrival_time": 553.0,
-     "departure_time": 572.0
+     "arrival_time": 475.284,
+     "departure_time": 494.284
     }
    ]
   },
@@ -217,7 +217,7 @@
      "patient_id": "p93",
      "service_id": "s3",
      "arrival_time": 58.052,
-     "departure_time": 77.052
+     "departure_time": 77.05199999999999
     },
     {
      "patient_id": "p4",
@@ -253,7 +253,7 @@
      "patient_id": "p3",
      "service_id": "s3",
      "arrival_time": 241.316,
-     "departure_time": 260.316
+     "departure_time": 260.31600000000003
     },
     {
      "patient_id": "p61",
@@ -288,8 +288,8 @@
     {
      "patient_id": "p1",
      "service_id": "s2",
-     "arrival_time": 571.0,
-     "departure_time": 590.0
+     "arrival_time": 477.264,
+     "departure_time": 496.264
     }
    ]
   },
@@ -359,6 +359,93 @@
   },
   {
    "caregiver_id": "c9",
+   "locations": []
+  },
+  {
+   "caregiver_id": "c10",
+   "locations": [
+    {
+     "patient_id": "p54",
+     "service_id": "s4",
+     "arrival_time": 33.0,
+     "departure_time": 52.0
+    },
+    {
+     "patient_id": "p7",
+     "service_id": "s6",
+     "arrival_time": 137.0,
+     "departure_time": 156.0
+    },
+    {
+     "patient_id": "p91",
+     "service_id": "s4",
+     "arrival_time": 216.676,
+     "departure_time": 235.676
+    },
+    {
+     "patient_id": "p62",
+     "service_id": "s5",
+     "arrival_time": 246.306,
+     "departure_time": 265.30600000000004
+    },
+    {
+     "patient_id": "p78",
+     "service_id": "s5",
+     "arrival_time": 276.73,
+     "departure_time": 295.73
+    },
+    {
+     "patient_id": "p77",
+     "service_id": "s4",
+     "arrival_time": 308.768,
+     "departure_time": 327.768
+    },
+    {
+     "patient_id": "p9",
+     "service_id": "s5",
+     "arrival_time": 337.768,
+     "departure_time": 356.768
+    },
+    {
+     "patient_id": "p71",
+     "service_id": "s6",
+     "arrival_time": 368.81,
+     "departure_time": 387.81
+    },
+    {
+     "patient_id": "p72",
+     "service_id": "s5",
+     "arrival_time": 393.641,
+     "departure_time": 412.641
+    },
+    {
+     "patient_id": "p69",
+     "service_id": "s4",
+     "arrival_time": 437.238,
+     "departure_time": 456.238
+    },
+    {
+     "patient_id": "p76",
+     "service_id": "s6",
+     "arrival_time": 472.17,
+     "departure_time": 491.17
+    },
+    {
+     "patient_id": "p14",
+     "service_id": "s4",
+     "arrival_time": 510.275,
+     "departure_time": 529.275
+    },
+    {
+     "patient_id": "p96",
+     "service_id": "s4",
+     "arrival_time": 553.688,
+     "departure_time": 572.688
+    }
+   ]
+  },
+  {
+   "caregiver_id": "c11",
    "locations": [
     {
      "patient_id": "p50",
@@ -379,15 +466,175 @@
      "departure_time": 311.248
     },
     {
+     "patient_id": "p10",
+     "service_id": "s6",
+     "arrival_time": 401.0,
+     "departure_time": 420.0
+    },
+    {
      "patient_id": "p81",
      "service_id": "s6",
-     "arrival_time": 321.544,
-     "departure_time": 340.544
+     "arrival_time": 428.062,
+     "departure_time": 447.062
     }
    ]
   },
   {
-   "caregiver_id": "c10",
+   "caregiver_id": "c12",
+   "locations": [
+    {
+     "patient_id": "p65",
+     "service_id": "s4",
+     "arrival_time": 75.0,
+     "departure_time": 94.0
+    },
+    {
+     "patient_id": "p11",
+     "service_id": "s5",
+     "arrival_time": 117.259,
+     "departure_time": 136.25900000000001
+    },
+    {
+     "patient_id": "p89",
+     "service_id": "s4",
+     "arrival_time": 195.696,
+     "departure_time": 214.696
+    },
+    {
+     "patient_id": "p84",
+     "service_id": "s5",
+     "arrival_time": 245.336,
+     "departure_time": 264.336
+    },
+    {
+     "patient_id": "p74",
+     "service_id": "s5",
+     "arrival_time": 289.634,
+     "departure_time": 308.634
+    },
+    {
+     "patient_id": "p80",
+     "service_id": "s4",
+     "arrival_time": 421.0,
+     "departure_time": 440.0
+    },
+    {
+     "patient_id": "p73",
+     "service_id": "s6",
+     "arrival_time": 500.984,
+     "departure_time": 519.9839999999999
+    },
+    {
+     "patient_id": "p38",
+     "service_id": "s6",
+     "arrival_time": 539.219,
+     "departure_time": 558.219
+    },
+    {
+     "patient_id": "p29",
+     "service_id": "s4",
+     "arrival_time": 581.926,
+     "departure_time": 600.926
+    }
+   ]
+  },
+  {
+   "caregiver_id": "c13",
+   "locations": [
+    {
+     "patient_id": "p82",
+     "service_id": "s4",
+     "arrival_time": 108.456,
+     "departure_time": 127.456
+    },
+    {
+     "patient_id": "p55",
+     "service_id": "s5",
+     "arrival_time": 133.287,
+     "departure_time": 152.287
+    },
+    {
+     "patient_id": "p95",
+     "service_id": "s6",
+     "arrival_time": 161.721,
+     "departure_time": 180.721
+    },
+    {
+     "patient_id": "p52",
+     "service_id": "s4",
+     "arrival_time": 189.0,
+     "departure_time": 208.0
+    },
+    {
+     "patient_id": "p97",
+     "service_id": "s5",
+     "arrival_time": 225.029,
+     "departure_time": 244.029
+    },
+    {
+     "patient_id": "p8",
+     "service_id": "s5",
+     "arrival_time": 249.128,
+     "departure_time": 268.128
+    },
+    {
+     "patient_id": "p78",
+     "service_id": "s6",
+     "arrival_time": 276.73,
+     "departure_time": 295.73
+    },
+    {
+     "patient_id": "p77",
+     "service_id": "s5",
+     "arrival_time": 308.768,
+     "departure_time": 327.768
+    },
+    {
+     "patient_id": "p21",
+     "service_id": "s4",
+     "arrival_time": 333.851,
+     "departure_time": 352.851
+    },
+    {
+     "patient_id": "p32",
+     "service_id": "s5",
+     "arrival_time": 377.69,
+     "departure_time": 396.69
+    },
+    {
+     "patient_id": "p99",
+     "service_id": "s6",
+     "arrival_time": 400.296,
+     "departure_time": 419.296
+    },
+    {
+     "patient_id": "p98",
+     "service_id": "s6",
+     "arrival_time": 423.768,
+     "departure_time": 442.768
+    },
+    {
+     "patient_id": "p70",
+     "service_id": "s4",
+     "arrival_time": 462.184,
+     "departure_time": 481.184
+    },
+    {
+     "patient_id": "p85",
+     "service_id": "s6",
+     "arrival_time": 486.184,
+     "departure_time": 505.184
+    },
+    {
+     "patient_id": "p75",
+     "service_id": "s5",
+     "arrival_time": 512.994,
+     "departure_time": 531.994
+    }
+   ]
+  },
+  {
+   "caregiver_id": "c14",
    "locations": [
     {
      "patient_id": "p35",
@@ -404,8 +651,8 @@
     {
      "patient_id": "p27",
      "service_id": "s5",
-     "arrival_time": 143.37,
-     "departure_time": 162.37
+     "arrival_time": 131.165,
+     "departure_time": 150.165
     },
     {
      "patient_id": "p17",
@@ -421,31 +668,31 @@
     },
     {
      "patient_id": "p84",
-     "service_id": "s5",
-     "arrival_time": 247.428,
-     "departure_time": 266.428
+     "service_id": "s6",
+     "arrival_time": 245.336,
+     "departure_time": 264.336
     },
     {
      "patient_id": "p74",
      "service_id": "s6",
-     "arrival_time": 292.628,
-     "departure_time": 311.628
+     "arrival_time": 289.634,
+     "departure_time": 308.634
     },
     {
      "patient_id": "p46",
      "service_id": "s5",
-     "arrival_time": 329.656,
-     "departure_time": 348.656
+     "arrival_time": 326.662,
+     "departure_time": 345.662
     },
     {
      "patient_id": "p94",
      "service_id": "s4",
-     "arrival_time": 360.739,
-     "departure_time": 379.739
+     "arrival_time": 357.745,
+     "departure_time": 376.745
     },
     {
      "patient_id": "p80",
-     "service_id": "s4",
+     "service_id": "s5",
      "arrival_time": 421.0,
      "departure_time": 440.0
     },
@@ -457,178 +704,38 @@
     },
     {
      "patient_id": "p73",
-     "service_id": "s6",
+     "service_id": "s5",
      "arrival_time": 500.984,
-     "departure_time": 519.984
+     "departure_time": 519.9839999999999
     },
     {
      "patient_id": "p79",
-     "service_id": "s6",
+     "service_id": "s4",
      "arrival_time": 590.589,
      "departure_time": 609.589
     }
    ]
   },
   {
-   "caregiver_id": "c11",
-   "locations": []
-  },
-  {
-   "caregiver_id": "c12",
-   "locations": [
-    {
-     "patient_id": "p65",
-     "service_id": "s4",
-     "arrival_time": 75.0,
-     "departure_time": 94.0
-    },
-    {
-     "patient_id": "p11",
-     "service_id": "s5",
-     "arrival_time": 117.259,
-     "departure_time": 136.259
-    },
-    {
-     "patient_id": "p89",
-     "service_id": "s4",
-     "arrival_time": 195.697,
-     "departure_time": 214.697
-    },
-    {
-     "patient_id": "p84",
-     "service_id": "s6",
-     "arrival_time": 247.428,
-     "departure_time": 266.428
-    },
-    {
-     "patient_id": "p74",
-     "service_id": "s5",
-     "arrival_time": 292.628,
-     "departure_time": 311.628
-    },
-    {
-     "patient_id": "p80",
-     "service_id": "s5",
-     "arrival_time": 421.0,
-     "departure_time": 440.0
-    },
-    {
-     "patient_id": "p73",
-     "service_id": "s5",
-     "arrival_time": 500.984,
-     "departure_time": 519.984
-    },
-    {
-     "patient_id": "p38",
-     "service_id": "s6",
-     "arrival_time": 539.219,
-     "departure_time": 558.219
-    },
-    {
-     "patient_id": "p29",
-     "service_id": "s4",
-     "arrival_time": 591.0,
-     "departure_time": 610.0
-    }
-   ]
-  },
-  {
-   "caregiver_id": "c13",
-   "locations": [
-    {
-     "patient_id": "p88",
-     "service_id": "s4",
-     "arrival_time": 117.071,
-     "departure_time": 136.071
-    },
-    {
-     "patient_id": "p82",
-     "service_id": "s6",
-     "arrival_time": 139.233,
-     "departure_time": 158.233
-    },
-    {
-     "patient_id": "p55",
-     "service_id": "s5",
-     "arrival_time": 164.064,
-     "departure_time": 183.064
-    },
-    {
-     "patient_id": "p8",
-     "service_id": "s5",
-     "arrival_time": 203.164,
-     "departure_time": 222.164
-    },
-    {
-     "patient_id": "p62",
-     "service_id": "s5",
-     "arrival_time": 229.974,
-     "departure_time": 248.974
-    },
-    {
-     "patient_id": "p78",
-     "service_id": "s5",
-     "arrival_time": 249.974,
-     "departure_time": 268.974
-    },
-    {
-     "patient_id": "p77",
-     "service_id": "s5",
-     "arrival_time": 287.514,
-     "departure_time": 306.514
-    },
-    {
-     "patient_id": "p9",
-     "service_id": "s5",
-     "arrival_time": 316.514,
-     "departure_time": 335.514
-    },
-    {
-     "patient_id": "p71",
-     "service_id": "s6",
-     "arrival_time": 347.556,
-     "departure_time": 366.556
-    },
-    {
-     "patient_id": "p72",
-     "service_id": "s6",
-     "arrival_time": 406.001,
-     "departure_time": 425.001
-    },
-    {
-     "patient_id": "p14",
-     "service_id": "s4",
-     "arrival_time": 471.0,
-     "departure_time": 490.0
-    },
-    {
-     "patient_id": "p10",
-     "service_id": "s6",
-     "arrival_time": 516.627,
-     "departure_time": 535.627
-    },
-    {
-     "patient_id": "p96",
-     "service_id": "s4",
-     "arrival_time": 537.863,
-     "departure_time": 556.863
-    }
-   ]
-  },
-  {
-   "caregiver_id": "c14",
+   "caregiver_id": "c15",
    "locations": [
     {
      "patient_id": "p49",
      "service_id": "s5",
-     "arrival_time": 105.8,
-     "departure_time": 124.8
+     "arrival_time": 88.0,
+     "departure_time": 107.0
+    },
+    {
+     "patient_id": "p6",
+     "service_id": "s6",
+     "arrival_time": 112.385,
+     "departure_time": 131.385
     },
     {
      "patient_id": "p86",
      "service_id": "s5",
-     "arrival_time": 132.8,
-     "departure_time": 151.8
+     "arrival_time": 139.195,
+     "departure_time": 158.195
     },
     {
      "patient_id": "p90",
@@ -637,179 +744,16 @@
      "departure_time": 206.0
     },
     {
-     "patient_id": "p100",
-     "service_id": "s4",
-     "arrival_time": 345.153,
-     "departure_time": 364.153
-    },
-    {
-     "patient_id": "p85",
-     "service_id": "s4",
-     "arrival_time": 457.0,
-     "departure_time": 476.0
-    },
-    {
-     "patient_id": "p75",
-     "service_id": "s5",
-     "arrival_time": 483.81,
-     "departure_time": 502.81
-    }
-   ]
-  },
-  {
-   "caregiver_id": "c15",
-   "locations": [
-    {
-     "patient_id": "p82",
-     "service_id": "s4",
-     "arrival_time": 139.233,
-     "departure_time": 158.233
-    },
-    {
-     "patient_id": "p95",
+     "patient_id": "p39",
      "service_id": "s6",
-     "arrival_time": 173.099,
-     "departure_time": 192.099
-    },
-    {
-     "patient_id": "p52",
-     "service_id": "s4",
-     "arrival_time": 198.182,
-     "departure_time": 217.182
-    },
-    {
-     "patient_id": "p97",
-     "service_id": "s5",
-     "arrival_time": 234.211,
-     "departure_time": 253.211
-    },
-    {
-     "patient_id": "p21",
-     "service_id": "s4",
-     "arrival_time": 262.431,
-     "departure_time": 281.431
-    },
-    {
-     "patient_id": "p77",
-     "service_id": "s4",
-     "arrival_time": 287.514,
-     "departure_time": 306.514
-    },
-    {
-     "patient_id": "p71",
-     "service_id": "s4",
-     "arrival_time": 347.556,
-     "departure_time": 366.556
-    },
-    {
-     "patient_id": "p28",
-     "service_id": "s6",
-     "arrival_time": 377.0,
-     "departure_time": 396.0
-    },
-    {
-     "patient_id": "p72",
-     "service_id": "s5",
-     "arrival_time": 406.001,
-     "departure_time": 425.001
-    },
-    {
-     "patient_id": "p76",
-     "service_id": "s6",
-     "arrival_time": 474.598,
-     "departure_time": 493.598
-    },
-    {
-     "patient_id": "p79",
-     "service_id": "s4",
-     "arrival_time": 590.589,
-     "departure_time": 609.589
-    }
-   ]
-  },
-  {
-   "caregiver_id": "c16",
-   "locations": []
-  },
-  {
-   "caregiver_id": "c17",
-   "locations": [
-    {
-     "patient_id": "p54",
-     "service_id": "s4",
-     "arrival_time": 104.399,
-     "departure_time": 123.399
-    },
-    {
-     "patient_id": "p7",
-     "service_id": "s6",
-     "arrival_time": 137.0,
-     "departure_time": 156.0
-    },
-    {
-     "patient_id": "p91",
-     "service_id": "s4",
-     "arrival_time": 216.676,
-     "departure_time": 235.676
-    },
-    {
-     "patient_id": "p78",
-     "service_id": "s6",
-     "arrival_time": 249.974,
-     "departure_time": 268.974
-    },
-    {
-     "patient_id": "p32",
-     "service_id": "s5",
-     "arrival_time": 304.0,
-     "departure_time": 323.0
-    },
-    {
-     "patient_id": "p99",
-     "service_id": "s6",
-     "arrival_time": 353.0,
-     "departure_time": 372.0
-    },
-    {
-     "patient_id": "p98",
-     "service_id": "s6",
-     "arrival_time": 410.0,
-     "departure_time": 429.0
-    },
-    {
-     "patient_id": "p69",
-     "service_id": "s4",
-     "arrival_time": 447.788,
-     "departure_time": 466.788
-    },
-    {
-     "patient_id": "p76",
-     "service_id": "s5",
-     "arrival_time": 474.598,
-     "departure_time": 493.598
-    }
-   ]
-  },
-  {
-   "caregiver_id": "c18",
-   "locations": [
-    {
-     "patient_id": "p6",
-     "service_id": "s6",
-     "arrival_time": 83.0,
-     "departure_time": 102.0
+     "arrival_time": 221.62,
+     "departure_time": 240.62
     },
     {
      "patient_id": "p45",
      "service_id": "s6",
-     "arrival_time": 125.0,
-     "departure_time": 144.0
-    },
-    {
-     "patient_id": "p39",
-     "service_id": "s6",
-     "arrival_time": 148.123,
-     "departure_time": 167.123
+     "arrival_time": 244.743,
+     "departure_time": 263.743
     },
     {
      "patient_id": "p92",
@@ -824,24 +768,79 @@
      "departure_time": 312.236
     },
     {
-     "patient_id": "p70",
+     "patient_id": "p100",
      "service_id": "s4",
-     "arrival_time": 417.0,
-     "departure_time": 436.0
+     "arrival_time": 345.153,
+     "departure_time": 364.153
     },
     {
      "patient_id": "p85",
-     "service_id": "s6",
-     "arrival_time": 457.0,
-     "departure_time": 476.0
+     "service_id": "s4",
+     "arrival_time": 486.184,
+     "departure_time": 505.184
     },
     {
      "patient_id": "p75",
      "service_id": "s6",
-     "arrival_time": 483.81,
-     "departure_time": 502.81
+     "arrival_time": 512.994,
+     "departure_time": 531.994
     }
    ]
+  },
+  {
+   "caregiver_id": "c16",
+   "locations": []
+  },
+  {
+   "caregiver_id": "c17",
+   "locations": [
+    {
+     "patient_id": "p88",
+     "service_id": "s4",
+     "arrival_time": 86.294,
+     "departure_time": 105.294
+    },
+    {
+     "patient_id": "p82",
+     "service_id": "s6",
+     "arrival_time": 108.456,
+     "departure_time": 127.456
+    },
+    {
+     "patient_id": "p71",
+     "service_id": "s4",
+     "arrival_time": 368.81,
+     "departure_time": 387.81
+    },
+    {
+     "patient_id": "p72",
+     "service_id": "s6",
+     "arrival_time": 393.641,
+     "departure_time": 412.641
+    },
+    {
+     "patient_id": "p28",
+     "service_id": "s6",
+     "arrival_time": 422.641,
+     "departure_time": 441.641
+    },
+    {
+     "patient_id": "p76",
+     "service_id": "s5",
+     "arrival_time": 472.17,
+     "departure_time": 491.17
+    },
+    {
+     "patient_id": "p79",
+     "service_id": "s6",
+     "arrival_time": 590.589,
+     "departure_time": 609.589
+    }
+   ]
+  },
+  {
+   "caregiver_id": "c18",
+   "locations": []
   },
   {
    "caregiver_id": "c19",
@@ -867,8 +866,8 @@
     {
      "patient_id": "p81",
      "service_id": "s5",
-     "arrival_time": 321.544,
-     "departure_time": 340.544
+     "arrival_time": 428.062,
+     "departure_time": 447.062
     }
    ]
   },

@@ -6,50 +6,50 @@ Solutions below the best published or listed values for public planning benchmar
 
 36 instances. Cost = (distance + total tardiness + maximum tardiness) / 3, as in the hhcrsp repository (https://github.com/iolab-uniud/hhcrsp). "Best published" is the lowest of three values: the lowest best value in Tables 6 and 7 of Ceschia, Di Gaspero, Rosati and Schaerf, International Transactions in Operational Research 33 (2026) 38-67, https://doi.org/10.1111/itor.13585, which include the authors' own results and those of Mankowska et al. (2014), Lasfargeas et al. (2019) and Kummer et al. (2020, 2024); the best-solutions table in the hhcrsp repository (solutions/mankowska_best.md); and Tables 3 and 4 of Montemanni, Ceschia and Schaerf, EURO Journal on Computational Optimization 13 (2025) 100101, https://doi.org/10.1016/j.ejco.2024.100101, which give one decimal. Their column of repository values repeats the repository's table, rounded; for those we give the repository's fuller value. The "Source" column says which. Instance groups B-G hold 25, 50, 75, 100, 200 and 300 patients.
 
-Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc_mankowska/validator_output/` holds the output of the hhcrsp repository's `validator.py` for each one: the validator accepts each solution and reports the total cost shown. For D7, E2, E4, F2, F3, F10, G2 and G7, the file holds only the validator's summary figures (total cost, total and maximum tardiness and, except for G7, distance); the other files hold its full output.
+Solutions are in `hhc_mankowska/solutions/`, in the hhcrsp solution format. `hhc_mankowska/validator_output/` holds the output of the hhcrsp repository's `validator.py` for each one: the validator accepts each solution and reports the total cost shown. Each file holds its full output.
 
 | Instance | File | Best published | Source | This solution |
 |---|---|---|---|---|
 | C6 | InstanzCPLEX_HCSRP_50_6 | 813.25 | paper | 811.053 |
 | D4 | InstanzCPLEX_HCSRP_75_4 | 770.60 | paper | 761.581 |
-| D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.722 |
-| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 562.620 |
+| D6 | InstanzCPLEX_HCSRP_75_6 | 688.15 | paper | 686.676 |
+| D7 | InstanzCPLEX_HCSRP_75_7 | 564.552 | repository | 560.645 |
 | D8 | InstanzCPLEX_HCSRP_75_8 | 647.95 | paper | 644.546 |
 | D9 | InstanzCPLEX_HCSRP_75_9 | 650.301 | repository | 649.816 |
 | D10 | InstanzCPLEX_HCSRP_75_10 | 1152.1 | repository | 1148.598 |
-| E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1255.026 |
-| E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 776.986 |
-| E3 | InstanzVNS_HCSRP_100_3 | 757.834 | repository | 742.846 |
-| E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 670.133 |
+| E1 | InstanzVNS_HCSRP_100_1 | 1255.93 | repository | 1247.417 |
+| E2 | InstanzVNS_HCSRP_100_2 | 778.38 | repository | 773.102 |
+| E3 | InstanzVNS_HCSRP_100_3 | 757.834 | repository | 740.798 |
+| E4 | InstanzVNS_HCSRP_100_4 | 679.57 | paper | 669.614 |
 | E5 | InstanzVNS_HCSRP_100_5 | 707.682 | repository | 702.943 |
-| E6 | InstanzVNS_HCSRP_100_6 | 748.906 | repository | 740.958 |
-| E7 | InstanzVNS_HCSRP_100_7 | 679.048 | repository | 677.385 |
-| E8 | InstanzVNS_HCSRP_100_8 | 707.114 | repository | 704.600 |
-| E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 829.535 |
-| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1212.888 |
-| F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1193.920 |
-| F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1121.424 |
-| F4 | InstanzVNS_HCSRP_200_4 | 1027.68 | paper | 1026.561 |
-| F5 | InstanzVNS_HCSRP_200_5 | 1191.46 | repository | 1188.104 |
-| F6 | InstanzVNS_HCSRP_200_6 | 1219.84 | repository | 1213.860 |
-| F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1033.835 |
-| F8 | InstanzVNS_HCSRP_200_8 | 1070.92 | repository | 1051.022 |
-| F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1168.287 |
-| F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1248.688 |
-| G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1620.967 |
-| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1564.983 |
-| G3 | InstanzVNS_HCSRP_300_3 | 1379.68 | repository | 1359.848 |
-| G4 | InstanzVNS_HCSRP_300_4 | 1418.59 | repository | 1380.038 |
-| G5 | InstanzVNS_HCSRP_300_5 | 1540.88 | repository | 1514.832 |
-| G6 | InstanzVNS_HCSRP_300_6 | 1619.5 | repository | 1588.030 |
-| G7 | InstanzVNS_HCSRP_300_7 | 1468.5 | repository | 1456.389 |
-| G8 | InstanzVNS_HCSRP_300_8 | 1420.91 | repository | 1403.456 |
-| G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1701.776 |
-| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1604.764 |
+| E6 | InstanzVNS_HCSRP_100_6 | 748.906 | repository | 738.716 |
+| E7 | InstanzVNS_HCSRP_100_7 | 679.048 | repository | 668.730 |
+| E8 | InstanzVNS_HCSRP_100_8 | 707.114 | repository | 702.420 |
+| E9 | InstanzVNS_HCSRP_100_9 | 840.14 | paper | 825.493 |
+| F1 | InstanzVNS_HCSRP_200_1 | 1229.68 | paper | 1209.864 |
+| F2 | InstanzVNS_HCSRP_200_2 | 1206.94 | repository | 1166.957 |
+| F3 | InstanzVNS_HCSRP_200_3 | 1128.6 | repository | 1098.767 |
+| F4 | InstanzVNS_HCSRP_200_4 | 1027.68 | paper | 1025.686 |
+| F5 | InstanzVNS_HCSRP_200_5 | 1191.46 | repository | 1185.709 |
+| F6 | InstanzVNS_HCSRP_200_6 | 1219.84 | repository | 1188.575 |
+| F7 | InstanzVNS_HCSRP_200_7 | 1062.99 | repository | 1023.321 |
+| F8 | InstanzVNS_HCSRP_200_8 | 1070.92 | repository | 1047.888 |
+| F9 | InstanzVNS_HCSRP_200_9 | 1177.93 | repository | 1144.244 |
+| F10 | InstanzVNS_HCSRP_200_10 | 1260.04 | repository | 1241.349 |
+| G1 | InstanzVNS_HCSRP_300_1 | 1650.16 | repository | 1584.146 |
+| G2 | InstanzVNS_HCSRP_300_2 | 1591.75 | repository | 1523.996 |
+| G3 | InstanzVNS_HCSRP_300_3 | 1379.68 | repository | 1348.151 |
+| G4 | InstanzVNS_HCSRP_300_4 | 1418.59 | repository | 1361.244 |
+| G5 | InstanzVNS_HCSRP_300_5 | 1540.88 | repository | 1486.159 |
+| G6 | InstanzVNS_HCSRP_300_6 | 1619.5 | repository | 1559.562 |
+| G7 | InstanzVNS_HCSRP_300_7 | 1468.5 | repository | 1406.131 |
+| G8 | InstanzVNS_HCSRP_300_8 | 1420.91 | repository | 1375.475 |
+| G9 | InstanzVNS_HCSRP_300_9 | 1742.76 | repository | 1675.749 |
+| G10 | InstanzVNS_HCSRP_300_10 | 1634.01 | repository | 1572.789 |
 
 Correction: versions 1.0 to 1.18 also listed B6 (440.929), D3 (612.869) and D5 (649.714) as below the best published values. That was wrong. Montemanni, Ceschia and Schaerf (2025, available online 5 December 2024) had already reported 440.9, 612.9 and 649.7 for them. Rounded to one decimal, our values are the same. We had not compared with that paper. The three have been removed.
 
-Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with cheaper ones; the values they replace were D8 (645.917), E3 (753.206), E8 (706.174), F5 (1190.778), F6 (1216.531), F7 (1038.735), F8 (1056.390), F9 (1177.866), F10 (1256.937), G1 (1641.246), G2 (1566.528), G3 (1377.235), G4 (1414.057), G5 (1521.714), G6 (1599.960), G7 (1466.542), G8 (1413.209), G9 (1736.828), G10 (1630.903). We sent earlier solutions for E1, E4, F1 and G6 to the hhcrsp maintainers, and the version 1.27 solutions on 23 Dec 2026. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution of version 1.27 (563.008) replaced earlier ones (563.428, then 563.332), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1 solution (1255.026) replaces an earlier one (1255.196). The F1 solution of version 1.27 (1221.610) replaced an earlier one (1224.479). Version 1.29 replaces D8 (645.869) and F8 (1055.700) with cheaper solutions (644.546 and 1054.146); both were sent to the hhcrsp maintainers on 23 Dec 2026. Version 1.30 replaces D10 (1148.653), E2 (777.748), F9 (1169.550) and G10 (1616.010) with cheaper solutions (1148.598, 777.035, 1168.287 and 1613.753); these four were sent on 23 Dec 2026. Version 1.32 replaces D7 (563.008), E4 (670.839), F1 (1221.610), F2 (1195.234), F3 (1123.270), F10 (1249.709), G1 (1635.738), G2 (1566.261), G3 (1371.599), G4 (1399.980), G5 (1518.618), G6 (1594.618), G7 (1458.564), G9 (1727.121) and G10 (1613.753) with cheaper solutions (the values in the table); these fifteen had not been sent when version 1.32 was released. Version 1.33 replaces E2 (777.035) and G4 (1394.908) with cheaper solutions (776.986 and 1394.828); these two had not been sent when version 1.33 was released. Version 1.34 replaces G4 (1394.828) with a cheaper solution (1390.792), which had not been sent when version 1.34 was released. Version 1.35 replaces E3 (749.923) and F8 (1054.146) with cheaper solutions (749.353 and 1053.529); the two new solutions had not been sent when version 1.35 was released. Version 1.36 replaces G1 (1625.005) and G4 (1390.792) with cheaper solutions (1624.632 and 1384.010); the two new solutions had not been sent when version 1.36 was released. Version 1.38 replaces G8 (1410.291) with a cheaper solution (1410.174), which had not been sent when version 1.38 was released. On 24 Dec 2026 we sent the version 1.38 solutions for D7, E2, E3, E4, F1, F2, F3, F8, F10 and G1 to G10 to the hhcrsp maintainers. Version 1.39 replaces G4 (1384.010) with a cheaper solution (1380.038), which had not been sent when version 1.39 was released. Version 1.40 replaces F1 (1219.866), F6 (1214.107), F8 (1053.529), G3 (1368.996), G6 (1594.364) and G8 (1410.174) with cheaper solutions (1215.946, 1213.860, 1051.022, 1368.961, 1593.151 and 1403.482), which had not been sent when version 1.40 was released. Version 1.41 replaces E3 (749.353), F1 (1215.946), G6 (1593.151) and G8 (1403.482) with cheaper solutions (742.846, 1212.888, 1590.051 and 1403.456), which had not been sent when version 1.41 was released. On 25 Dec 2026 we sent the version 1.41 solutions for E3, F1, F6, F8, G3, G4, G6 and G8 to the maintainers. Version 1.42 replaces G5 (1518.367) and G10 (1607.979) with cheaper solutions (1516.521 and 1607.632), which had not been sent when version 1.42 was released. Version 1.43 replaces G1 (1624.632), G3 (1368.961), G5 (1516.521), G6 (1590.051) and G10 (1607.632) with cheaper solutions (1620.967, 1359.848, 1514.832, 1588.030 and 1604.764), which had not been sent when version 1.43 was released. Version 1.44 replaces G9 (1715.357) with a cheaper solution (1701.776), which had not been sent when version 1.44 was released. Before version 1.27, D8 was 647.733, then 645.917; F7 was 1041.420, then 1038.735; G2 was 1566.994, then 1566.528.
+Version 1.27 replaces the solutions for D8, E3, E8, F5 to F10 and G1 to G10 with cheaper ones; the values they replace were D8 (645.917), E3 (753.206), E8 (706.174), F5 (1190.778), F6 (1216.531), F7 (1038.735), F8 (1056.390), F9 (1177.866), F10 (1256.937), G1 (1641.246), G2 (1566.528), G3 (1377.235), G4 (1414.057), G5 (1521.714), G6 (1599.960), G7 (1466.542), G8 (1413.209), G9 (1736.828), G10 (1630.903). We sent earlier solutions for E1, E4, F1 and G6 to the hhcrsp maintainers, and the version 1.27 solutions on 23 Dec 2026. The D4 solution (761.581) replaces earlier ones (767.714, then 761.919), the D7 solution of version 1.27 (563.008) replaced earlier ones (563.428, then 563.332), the D9 and E9 solutions (649.816, 829.535) replace earlier ones (649.828, 838.623), and the E1 solution (1255.026) replaces an earlier one (1255.196). The F1 solution of version 1.27 (1221.610) replaced an earlier one (1224.479). Version 1.29 replaces D8 (645.869) and F8 (1055.700) with cheaper solutions (644.546 and 1054.146); both were sent to the hhcrsp maintainers on 23 Dec 2026. Version 1.30 replaces D10 (1148.653), E2 (777.748), F9 (1169.550) and G10 (1616.010) with cheaper solutions (1148.598, 777.035, 1168.287 and 1613.753); these four were sent on 23 Dec 2026. Version 1.32 replaces D7 (563.008), E4 (670.839), F1 (1221.610), F2 (1195.234), F3 (1123.270), F10 (1249.709), G1 (1635.738), G2 (1566.261), G3 (1371.599), G4 (1399.980), G5 (1518.618), G6 (1594.618), G7 (1458.564), G9 (1727.121) and G10 (1613.753) with cheaper solutions (the values in the table); these fifteen had not been sent when version 1.32 was released. Version 1.33 replaces E2 (777.035) and G4 (1394.908) with cheaper solutions (776.986 and 1394.828); these two had not been sent when version 1.33 was released. Version 1.34 replaces G4 (1394.828) with a cheaper solution (1390.792), which had not been sent when version 1.34 was released. Version 1.35 replaces E3 (749.923) and F8 (1054.146) with cheaper solutions (749.353 and 1053.529); the two new solutions had not been sent when version 1.35 was released. Version 1.36 replaces G1 (1625.005) and G4 (1390.792) with cheaper solutions (1624.632 and 1384.010); the two new solutions had not been sent when version 1.36 was released. Version 1.38 replaces G8 (1410.291) with a cheaper solution (1410.174), which had not been sent when version 1.38 was released. On 24 Dec 2026 we sent the version 1.38 solutions for D7, E2, E3, E4, F1, F2, F3, F8, F10 and G1 to G10 to the hhcrsp maintainers. Version 1.39 replaces G4 (1384.010) with a cheaper solution (1380.038), which had not been sent when version 1.39 was released. Version 1.40 replaces F1 (1219.866), F6 (1214.107), F8 (1053.529), G3 (1368.996), G6 (1594.364) and G8 (1410.174) with cheaper solutions (1215.946, 1213.860, 1051.022, 1368.961, 1593.151 and 1403.482), which had not been sent when version 1.40 was released. Version 1.41 replaces E3 (749.353), F1 (1215.946), G6 (1593.151) and G8 (1403.482) with cheaper solutions (742.846, 1212.888, 1590.051 and 1403.456), which had not been sent when version 1.41 was released. On 25 Dec 2026 we sent the version 1.41 solutions for E3, F1, F6, F8, G3, G4, G6 and G8 to the maintainers. Version 1.42 replaces G5 (1518.367) and G10 (1607.979) with cheaper solutions (1516.521 and 1607.632), which had not been sent when version 1.42 was released. Version 1.43 replaces G1 (1624.632), G3 (1368.961), G5 (1516.521), G6 (1590.051) and G10 (1607.632) with cheaper solutions (1620.967, 1359.848, 1514.832, 1588.030 and 1604.764), which had not been sent when version 1.43 was released. Version 1.44 replaces G9 (1715.357) with a cheaper solution (1701.776), which had not been sent when version 1.44 was released. On 26 Dec 2026 we sent the version 1.44 solutions for G1, G3, G5, G6, G9 and G10 to the maintainers. Version 1.45 replaces D6 (686.722), D7 (562.620), E1 (1255.026), E2 (776.986), E3 (742.846), E4 (670.133), E6 (740.958), E7 (677.385), E8 (704.600), E9 (829.535), F1 (1212.888), F2 (1193.920), F3 (1121.424), F4 (1026.561), F5 (1188.104), F6 (1213.860), F7 (1033.835), F8 (1051.022), F9 (1168.287), F10 (1248.688), G1 (1620.967), G2 (1564.983), G3 (1359.848), G4 (1380.038), G5 (1514.832), G6 (1588.030), G7 (1456.389), G8 (1403.456), G9 (1701.776) and G10 (1604.764) with cheaper solutions (the values in the table), each improved from our own earlier solution; these thirty had not been sent when version 1.45 was released. Before version 1.27, D8 was 647.733, then 645.917; F7 was 1041.420, then 1038.735; G2 was 1566.994, then 1566.528.
 
 ## Unified home health care routing (UHHC): Bazirha et al. (2023a) instances
 
@@ -83,21 +83,21 @@ The repository's validator does not check every rule of the problem's definition
 | Instance | Best published (Ceschia et al. 2027, Table 10) | Lower bound (Table 10) | This solution, strict lunch | This solution, any lunch the validator accepts |
 |---|---|---|---|---|
 | i-054 | 65,188 | none | 53,378 | 53,168 |
-| i-077 | 16,164 | none | 14,549 | 14,549 |
-| i-083 | 12,831 | 7,349 | 10,609 | 10,609 |
+| i-077 | 16,164 | none | 14,452 | 14,452 |
+| i-083 | 12,831 | 7,349 | 10,565 | 10,565 |
 | i-100 | 14,744 | 14,538 | 14,676 | 14,676 |
 | i-126 | 47,475 | none | 38,303 | 38,303 |
 | i-164 | 58,873 | none | 52,947 | 52,069 |
 | i-185 | 26,591 | none | 23,814 | 23,814 |
 | i-219 | 11,086 | none | 9,871 | 9,871 |
 | i-235 | 4,702 | 1,913 | 3,086 | 3,086 |
-| i-263 | 36,933 | none | 32,392 | 32,392 |
+| i-263 | 36,933 | none | 32,246 | 32,246 |
 | i-316 | 10,196 | 9,063 | 9,942 | 9,871 |
 | i-360 | 46,205 | none | 39,964 | 39,631 |
-| i-369 | 25,225 | 16,402 | 23,303 | 23,303 |
+| i-369 | 25,225 | 16,402 | 23,292 | 23,292 |
 | i-406 | 25,260 (repository) | none | 23,897 | 23,897 |
 | i-414 | 33,457 | 24,660 | 29,992 | 29,992 |
-| i-446 | 21,463 | 15,965 | 20,442 | 20,442 |
+| i-446 | 21,463 | 15,965 | 20,318 | 20,318 |
 
 **Two readings of the lunch rule.** The repository's validator accepts a lunch taken at a patient's home either after the visit there or before it. In the solutions the authors published, each lunch comes just before the next visit, at that patient's home. We asked the authors on 24 December 2026 which is intended and have no answer yet, so we give our cheapest solution under each reading. "Strict lunch" means every lunch is placed as in the authors' published solutions. "Any lunch the validator accepts" also allows a lunch just after a visit, which their published solutions never use. Where one solution is the cheapest under both, the two columns show the same value. The strict reading is probably the intended one: the validator also accepts plans for i-116 below the value the paper proves optimal, so we claim nothing for i-116. If it is confirmed, only the strict column stands. All sixteen strict values are below the best published ones.
 
@@ -105,7 +105,7 @@ The solutions are `uhhc/<instance>.sol.json`. For i-054, i-164, i-316 and i-360 
 
 For i-406, the SA best-value cell of Table 10 is misprinted (it shows "b"), so we compare with the authors' simulated annealing solution in their repository, whose stated costs add up to 25,260.
 
-The instances are `instances/validation/<instance>.json` in the UHHC repository; each solution's validator output is next to it, in `<instance>_validator_output.txt`. The repository's validator accepts each solution. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; lunch breaks start within their window; and each lunch break is taken at a patient that caregiver visits, just before or just after that visit, or at the depot by a caregiver with no visits. The i-235 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-235.sol.json`, 4,702, the value in Table 10); versions 1.7 to 1.10 wrongly said it was not built from a repository solution. The i-100 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-100.sol.json`, 14,744, the value in Table 10). Of the other fourteen, the thirteen first published by version 1.41 did not start from a repository solution then; we have not traced the starting plans of the newer solutions, or of i-406. For i-100 and i-235 the best published value is the exact method's (CP-SAT) upper bound; simulated annealing's best values are 15,119 and 6,021. The i-054, i-077, i-083, i-126, i-164, i-219, i-235, i-316, i-360, i-414 and i-446 solutions replace earlier ones (61,620, then 59,301, then 56,890; 15,167; 12,018; 44,594, then 42,279; 56,007, then 55,175, then 53,121; 10,839, then 10,570, then 10,131; 4,156; 9,899; 43,681; 31,110, then 30,162; and 21,037). Version 1.42 adds i-406 and the strict column, and replaces the solutions for i-054 (53,207), i-077 (15,088), i-083 (11,588), i-126 (39,050), i-185 (26,013), i-219 (9,877), i-235 (3,721), i-263 (36,893), i-360 (39,691), i-369 (23,865), i-414 (30,062), i-446 (20,734) with cheaper ones. Version 1.43 replaces the solutions for i-077 (14,724 strict, 14,579 any lunch), i-083 (10,806), i-185 (23,914), i-263 (32,723), i-369 (23,323), i-406 (24,186) and i-446 (20,635 strict, 20,494 any lunch) with cheaper ones; the new i-077 and i-446 solutions are the cheapest we have under both readings.
+The instances are `instances/validation/<instance>.json` in the UHHC repository; each solution's validator output is next to it, in `<instance>_validator_output.txt`. The repository's validator accepts each solution. The values shown are the validator's totals, on the same scale as Table 10 (no halving, unlike Table 9). As above, the files leave `cost_components` empty. In this formulation lateness, overtime, unvisited optional patients and missed lunch breaks are costs, not violations. We also checked each solution with our own checker (not included here) against the hard rules: every required service of each visited patient is delivered once by a qualified caregiver; travel times are respected and each visit lasts exactly its service duration; all services of a patient start within one of that patient's time windows; where a patient has two services, two different caregivers give them; simultaneous services start together and sequential ones start within their stated gap; lunch breaks start within their window; and each lunch break is taken at a patient that caregiver visits, just before or just after that visit, or at the depot by a caregiver with no visits. The i-235 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-235.sol.json`, 4,702, the value in Table 10); versions 1.7 to 1.10 wrongly said it was not built from a repository solution. The i-100 solution was improved starting from the repository's CP-SAT reference solution (`solutions/cp-sat/i-100.sol.json`, 14,744, the value in Table 10). Of the other fourteen, the thirteen first published by version 1.41 did not start from a repository solution then; we have not traced the starting plans of the newer solutions, or of i-406. For i-100 and i-235 the best published value is the exact method's (CP-SAT) upper bound; simulated annealing's best values are 15,119 and 6,021. The i-054, i-077, i-083, i-126, i-164, i-219, i-235, i-316, i-360, i-414 and i-446 solutions replace earlier ones (61,620, then 59,301, then 56,890; 15,167; 12,018; 44,594, then 42,279; 56,007, then 55,175, then 53,121; 10,839, then 10,570, then 10,131; 4,156; 9,899; 43,681; 31,110, then 30,162; and 21,037). Version 1.42 adds i-406 and the strict column, and replaces the solutions for i-054 (53,207), i-077 (15,088), i-083 (11,588), i-126 (39,050), i-185 (26,013), i-219 (9,877), i-235 (3,721), i-263 (36,893), i-360 (39,691), i-369 (23,865), i-414 (30,062), i-446 (20,734) with cheaper ones. Version 1.43 replaces the solutions for i-077 (14,724 strict, 14,579 any lunch), i-083 (10,806), i-185 (23,914), i-263 (32,723), i-369 (23,323), i-406 (24,186) and i-446 (20,635 strict, 20,494 any lunch) with cheaper ones; the new i-077 and i-446 solutions are the cheapest we have under both readings. Version 1.45 replaces the solutions for i-077 (14,549), i-083 (10,609), i-263 (32,392), i-369 (23,303) and i-446 (20,442) with cheaper ones, each also the cheapest we have under both readings.
 
 ## Hospital timetabling: IHTP (IHTC-2024)
 
