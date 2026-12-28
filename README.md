@@ -116,6 +116,8 @@ The instances are `instances/validation/<instance>.json` in the UHHC repository;
 
 Both pass the official IHTP_Validator with no violations; its output is in `ihtp/`. The i10 value of 20,420 listed then was our own earlier submission (14 Dec 2026); the i15 value listed then was by Sangyeon Wang (12 Dec 2026). Both were sent to the official board, https://ihtc2024.github.io/ihtp/index.html, on 15 Dec 2026. On 24 Dec 2026 the board listed lower values: 20,400 for i10 and 12,066 for i15. Those solutions are not in this record.
 
+Our i10 and i15 plans were improved starting from plans by Sangyeon Wang, posted on the IHTC 2024 board on 12 December 2026. Both keep every patient's day and room from those plans. The board states no licence for submitted plans. Our CC BY 4.0 licence covers only our own contribution to these files, not Sangyeon Wang's work.
+
 ## Railway timetabling: PESPlib
 
 | Instance | Listed best at comparison | This solution | Sent to TimPassLib |
@@ -150,4 +152,4 @@ Version 1.2 included a solution for UHHC instance K2. It was withdrawn in versio
 
 ## Licence
 
-The solution files are released under CC BY 4.0. Please cite this record or credit "Adam Faust, MOBLUEHQ, Inc."
+Our own contribution to the solution files is released under CC BY 4.0. Work by others that we started from stays theirs. Please cite this record or credit "Adam Faust, MOBLUEHQ, Inc."
